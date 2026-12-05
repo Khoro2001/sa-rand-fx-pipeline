@@ -143,6 +143,22 @@ The model is a star schema: `fx_daily`, `fx_monthly` and `fx_latest` link to `di
 
 ---
 
+## Tech stack
+
+| Area | Tools |
+|---|---|
+| Data source | European Central Bank reference rates via the Frankfurter API |
+| Language | Python 3.12 |
+| Data processing | pandas, requests |
+| Warehouse and SQL | DuckDB (window functions, moving averages, volatility, basket index) |
+| Storage layers | Bronze (raw JSON), silver (CSV), gold (CSV) |
+| Testing | pytest (offline, against a simulated API) |
+| Automation | GitHub Actions (weekday schedule, concurrency control, run logging) |
+| Dashboard | HTML, CSS and JavaScript with Chart.js and PapaParse, hosted on GitHub Pages |
+| BI | Power BI Project (PBIP): star schema in TMDL, PBIR report, DAX measures |
+
+---
+
 ## Repository structure
 
 ```
