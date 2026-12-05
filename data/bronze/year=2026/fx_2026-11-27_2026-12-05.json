@@ -1,0 +1,333 @@
+{
+"run_id": "20261205T173141Z-baaad2",
+"requested_from": "2026-11-27",
+"requested_to": "2026-12-05",
+"provider": "ECB",
+"base": "ZAR",
+"records": [
+{
+"date": "2026-11-27",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.086502
+},
+{
+"date": "2026-11-27",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31717
+},
+{
+"date": "2026-11-27",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.048208
+},
+{
+"date": "2026-11-27",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.38385
+},
+{
+"date": "2026-11-27",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.052646
+},
+{
+"date": "2026-11-27",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.043961
+},
+{
+"date": "2026-11-27",
+"base": "ZAR",
+"quote": "INR",
+"rate": 5.3648
+},
+{
+"date": "2026-11-27",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 9.203
+},
+{
+"date": "2026-11-27",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.057684
+},
+{
+"date": "2026-11-30",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.086681
+},
+{
+"date": "2026-11-30",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31857
+},
+{
+"date": "2026-11-30",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.048146
+},
+{
+"date": "2026-11-30",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.38121
+},
+{
+"date": "2026-11-30",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.052601
+},
+{
+"date": "2026-11-30",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.043916
+},
+{
+"date": "2026-11-30",
+"base": "ZAR",
+"quote": "INR",
+"rate": 5.2895
+},
+{
+"date": "2026-11-30",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 9.1478
+},
+{
+"date": "2026-11-30",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.057303
+},
+{
+"date": "2026-12-01",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.086725
+},
+{
+"date": "2026-12-01",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.32043
+},
+{
+"date": "2026-12-01",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.048605
+},
+{
+"date": "2026-12-01",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.38433
+},
+{
+"date": "2026-12-01",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.052872
+},
+{
+"date": "2026-12-01",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.044171
+},
+{
+"date": "2026-12-01",
+"base": "ZAR",
+"quote": "INR",
+"rate": 5.3344
+},
+{
+"date": "2026-12-01",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 9.2192
+},
+{
+"date": "2026-12-01",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.057667
+},
+{
+"date": "2026-12-02",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.086685
+},
+{
+"date": "2026-12-02",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.32119
+},
+{
+"date": "2026-12-02",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.048791
+},
+{
+"date": "2026-12-02",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.38251
+},
+{
+"date": "2026-12-02",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.052902
+},
+{
+"date": "2026-12-02",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.044112
+},
+{
+"date": "2026-12-02",
+"base": "ZAR",
+"quote": "INR",
+"rate": 5.3404
+},
+{
+"date": "2026-12-02",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 9.2668
+},
+{
+"date": "2026-12-02",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.05743
+},
+{
+"date": "2026-12-03",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.087127
+},
+{
+"date": "2026-12-03",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.32415
+},
+{
+"date": "2026-12-03",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.048917
+},
+{
+"date": "2026-12-03",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.38387
+},
+{
+"date": "2026-12-03",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.053246
+},
+{
+"date": "2026-12-03",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.044408
+},
+{
+"date": "2026-12-03",
+"base": "ZAR",
+"quote": "INR",
+"rate": 5.3599
+},
+{
+"date": "2026-12-03",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 9.2441
+},
+{
+"date": "2026-12-03",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.05765
+},
+{
+"date": "2026-12-04",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.087056
+},
+{
+"date": "2026-12-04",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.32614
+},
+{
+"date": "2026-12-04",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.048827
+},
+{
+"date": "2026-12-04",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.38143
+},
+{
+"date": "2026-12-04",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.052941
+},
+{
+"date": "2026-12-04",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.04416
+},
+{
+"date": "2026-12-04",
+"base": "ZAR",
+"quote": "INR",
+"rate": 5.3167
+},
+{
+"date": "2026-12-04",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 9.2091
+},
+{
+"date": "2026-12-04",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.057181
+}
+]
+}
