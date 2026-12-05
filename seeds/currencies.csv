@@ -1,0 +1,10 @@
+currency,currency_name,country_or_region,region,in_basket,why_it_matters
+USD,US dollar,United States,Americas,true,"Pricing currency for oil, gold, platinum and most global trade"
+EUR,Euro,Euro area,Europe,true,South Africa's largest trading bloc
+GBP,British pound,United Kingdom,Europe,true,Major investment and tourism partner
+CNY,Chinese yuan,China,Asia,true,South Africa's largest single trading partner
+JPY,Japanese yen,Japan,Asia,true,Key buyer of platinum-group metals and source of vehicles
+INR,Indian rupee,India,Asia,false,BRICS partner and fast-growing trade link
+BRL,Brazilian real,Brazil,Americas,false,BRICS peer and emerging-market comparison
+AUD,Australian dollar,Australia,Oceania,false,Commodity currency that often moves with the rand
+CHF,Swiss franc,Switzerland,Europe,false,Safe-haven currency used to gauge risk appetite
