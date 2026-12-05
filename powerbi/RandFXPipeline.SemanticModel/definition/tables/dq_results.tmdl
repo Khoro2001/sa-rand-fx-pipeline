@@ -1,0 +1,74 @@
+table dq_results
+	lineageTag: 89386edf-b619-5aae-ab0c-521bca43da8a
+
+	measure 'Checks Passed' = CALCULATE ( COUNTROWS ( dq_results ), dq_results[passed] = TRUE () )
+		formatString: 0
+		lineageTag: 390ed835-d6fe-5e6b-9e67-6a9ee9f37885
+
+	measure 'Checks Total' = COUNTROWS ( dq_results )
+		formatString: 0
+		lineageTag: ec9fa9e2-073d-523c-80f5-629f6990a772
+
+	measure 'Check Colour' = IF ( SELECTEDVALUE ( dq_results[passed] ), "#E3F4EA", IF ( SELECTEDVALUE ( dq_results[severity] ) = "error", "#FBE4E4", "#FDF1D8" ) )
+		lineageTag: d5d10d01-eb8e-521d-8e1a-ccff74954601
+
+	column check
+		dataType: string
+		lineageTag: 5e642daf-fe7a-59b0-9a28-79639c55cd79
+		summarizeBy: none
+		sourceColumn: check
+
+		annotation SummarizationSetBy = User
+
+	column severity
+		dataType: string
+		lineageTag: 50dc694b-5dc7-5187-b21b-8afad406ffd9
+		summarizeBy: none
+		sourceColumn: severity
+
+		annotation SummarizationSetBy = User
+
+	column passed
+		dataType: boolean
+		lineageTag: 5c68f007-a702-5e52-ba0a-a49c1d09b955
+		summarizeBy: none
+		sourceColumn: passed
+
+		annotation SummarizationSetBy = User
+
+	column failing_rows
+		dataType: int64
+		lineageTag: 62221c11-63a3-5e87-8e83-e1772448f06a
+		summarizeBy: none
+		sourceColumn: failing_rows
+
+		annotation SummarizationSetBy = User
+
+	column detail
+		dataType: string
+		lineageTag: 06bde32b-736c-583c-b148-4ff65af8120a
+		summarizeBy: none
+		sourceColumn: detail
+
+		annotation SummarizationSetBy = User
+
+	column run_id
+		dataType: string
+		lineageTag: f47c1470-a90f-54a7-a22e-b8ce9747f776
+		summarizeBy: none
+		sourceColumn: run_id
+
+		annotation SummarizationSetBy = User
+
+	partition dq_results = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents("https://raw.githubusercontent.com/Khoro2001/sa-rand-fx-pipeline/main/data/quality/dq_results.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Promoted, {"check", "severity", "passed", "failing_rows", "detail", "run_id"}, MissingField.UseNull),
+				    Blanks = Table.ReplaceValue(Selected, "", null, Replacer.ReplaceValue, Table.ColumnNames(Selected)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"check", type text}, {"severity", type text}, {"passed", type logical}, {"failing_rows", Int64.Type}, {"detail", type text}, {"run_id", type text}}, "en-US")
+				in
+				    Typed
+

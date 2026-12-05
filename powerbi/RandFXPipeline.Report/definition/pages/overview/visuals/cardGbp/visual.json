@@ -1,0 +1,60 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.0.0/schema.json",
+  "name": "cardGbp",
+  "position": {
+    "x": 682,
+    "y": 16,
+    "z": 3000,
+    "width": 185,
+    "height": 64,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fx_latest"
+                    }
+                  },
+                  "Property": "GBP ZAR"
+                }
+              },
+              "queryRef": "fx_latest.GBP ZAR",
+              "nativeQueryRef": "GBP ZAR"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Rand per pound'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

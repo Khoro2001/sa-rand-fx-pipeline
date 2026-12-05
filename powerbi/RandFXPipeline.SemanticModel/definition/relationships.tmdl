@@ -1,0 +1,12 @@
+relationship f7e1e457-8b49-59f5-85f6-795b8b562e9a
+	fromColumn: fx_daily.currency
+	toColumn: dim_currency.currency
+
+relationship 0f602646-37de-5c95-b8fc-a7b29121c006
+	fromColumn: fx_monthly.currency
+	toColumn: dim_currency.currency
+
+relationship 3bdf2447-7f3b-5228-b431-a5de5ff7ce60
+	fromColumn: fx_latest.currency
+	toColumn: dim_currency.currency
+

@@ -1,0 +1,106 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.0.0/schema.json",
+  "name": "lineRate",
+  "position": {
+    "x": 20,
+    "y": 96,
+    "z": 6000,
+    "width": 1240,
+    "height": 330,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fx_daily"
+                    }
+                  },
+                  "Property": "rate_date"
+                }
+              },
+              "queryRef": "fx_daily.rate_date",
+              "nativeQueryRef": "rate_date"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fx_daily"
+                    }
+                  },
+                  "Property": "Rate"
+                }
+              },
+              "queryRef": "fx_daily.Rate",
+              "nativeQueryRef": "Rate"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fx_daily"
+                    }
+                  },
+                  "Property": "50-day Average"
+                }
+              },
+              "queryRef": "fx_daily.50-day Average",
+              "nativeQueryRef": "50-day Average"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fx_daily"
+                    }
+                  },
+                  "Property": "200-day Average"
+                }
+              },
+              "queryRef": "fx_daily.200-day Average",
+              "nativeQueryRef": "200-day Average"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Rand per unit of the selected currency, with 50- and 200-day averages (higher = weaker rand)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

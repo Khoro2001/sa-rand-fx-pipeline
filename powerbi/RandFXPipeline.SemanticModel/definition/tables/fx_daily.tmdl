@@ -1,0 +1,95 @@
+table fx_daily
+	lineageTag: 0446d601-615a-5b03-a4b4-013603fdb515
+
+	measure Rate = AVERAGE ( fx_daily[zar_per_unit] )
+		formatString: 0.0000
+		lineageTag: a79e5f59-ab8b-551c-91d2-48ffd59a9623
+
+	measure '50-day Average' = AVERAGE ( fx_daily[ma_50] )
+		formatString: 0.0000
+		lineageTag: a275379d-e7f3-59e0-b5d2-c76a073e0058
+
+	measure '200-day Average' = AVERAGE ( fx_daily[ma_200] )
+		formatString: 0.0000
+		lineageTag: b0e4d010-d462-5a33-a810-9e39dc30fe1e
+
+	measure 'Volatility 30d' = AVERAGE ( fx_daily[volatility_30d_pct] )
+		formatString: 0.0
+		lineageTag: 55a48285-df67-507a-bd33-0f828eb009e3
+
+	measure 'Latest Rate' = VAR d = MAX ( fx_daily[rate_date] ) RETURN CALCULATE ( [Rate], fx_daily[rate_date] = d )
+		formatString: 0.0000
+		lineageTag: 4ed72ade-912c-5e75-9a13-0bb318e02444
+
+	column rate_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: bc9c0cca-a268-5365-a09f-548971954d7b
+		summarizeBy: none
+		sourceColumn: rate_date
+
+		annotation SummarizationSetBy = User
+
+	column currency
+		dataType: string
+		lineageTag: d879aced-0b9c-50b1-b76f-b12548e5b951
+		summarizeBy: none
+		sourceColumn: currency
+
+		annotation SummarizationSetBy = User
+
+	column zar_per_unit
+		dataType: double
+		formatString: 0.0000
+		lineageTag: 8aede806-b797-52bd-8356-68c69f4224eb
+		summarizeBy: none
+		sourceColumn: zar_per_unit
+
+		annotation SummarizationSetBy = User
+
+	column pct_change_1d
+		dataType: double
+		lineageTag: 3a8b1c27-6ed1-5726-a996-ed01139936e4
+		summarizeBy: none
+		sourceColumn: pct_change_1d
+
+		annotation SummarizationSetBy = User
+
+	column ma_50
+		dataType: double
+		formatString: 0.0000
+		lineageTag: 0096ecf6-99bc-5687-b05e-787df7c743b5
+		summarizeBy: none
+		sourceColumn: ma_50
+
+		annotation SummarizationSetBy = User
+
+	column ma_200
+		dataType: double
+		formatString: 0.0000
+		lineageTag: 003df555-3857-50f7-885d-3ff15ac489b1
+		summarizeBy: none
+		sourceColumn: ma_200
+
+		annotation SummarizationSetBy = User
+
+	column volatility_30d_pct
+		dataType: double
+		lineageTag: 83df6478-fe62-5f43-b0a8-531076e652f0
+		summarizeBy: none
+		sourceColumn: volatility_30d_pct
+
+		annotation SummarizationSetBy = User
+
+	partition fx_daily = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents("https://raw.githubusercontent.com/Khoro2001/sa-rand-fx-pipeline/main/data/gold/fx_daily.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Promoted, {"rate_date", "currency", "zar_per_unit", "pct_change_1d", "ma_50", "ma_200", "volatility_30d_pct"}, MissingField.UseNull),
+				    Blanks = Table.ReplaceValue(Selected, "", null, Replacer.ReplaceValue, Table.ColumnNames(Selected)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"rate_date", type date}, {"currency", type text}, {"zar_per_unit", type number}, {"pct_change_1d", type number}, {"ma_50", type number}, {"ma_200", type number}, {"volatility_30d_pct", type number}}, "en-US")
+				in
+				    Typed
+

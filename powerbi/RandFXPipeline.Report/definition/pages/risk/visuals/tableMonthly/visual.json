@@ -1,0 +1,144 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.0.0/schema.json",
+  "name": "tableMonthly",
+  "position": {
+    "x": 20,
+    "y": 412,
+    "z": 2000,
+    "width": 1240,
+    "height": 288,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fx_monthly"
+                    }
+                  },
+                  "Property": "currency"
+                }
+              },
+              "queryRef": "fx_monthly.currency",
+              "nativeQueryRef": "currency"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fx_monthly"
+                    }
+                  },
+                  "Property": "month"
+                }
+              },
+              "queryRef": "fx_monthly.month",
+              "nativeQueryRef": "month"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fx_monthly"
+                    }
+                  },
+                  "Property": "avg_rate"
+                }
+              },
+              "queryRef": "fx_monthly.avg_rate",
+              "nativeQueryRef": "avg_rate"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fx_monthly"
+                    }
+                  },
+                  "Property": "high_rate"
+                }
+              },
+              "queryRef": "fx_monthly.high_rate",
+              "nativeQueryRef": "high_rate"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fx_monthly"
+                    }
+                  },
+                  "Property": "low_rate"
+                }
+              },
+              "queryRef": "fx_monthly.low_rate",
+              "nativeQueryRef": "low_rate"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fx_monthly"
+                    }
+                  },
+                  "Property": "close_rate"
+                }
+              },
+              "queryRef": "fx_monthly.close_rate",
+              "nativeQueryRef": "close_rate"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fx_monthly"
+                    }
+                  },
+                  "Property": "pct_change_mom"
+                }
+              },
+              "queryRef": "fx_monthly.pct_change_mom",
+              "nativeQueryRef": "pct_change_mom"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Monthly summary'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

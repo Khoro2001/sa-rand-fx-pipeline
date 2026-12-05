@@ -1,0 +1,130 @@
+table fx_latest
+	lineageTag: 47933650-0e42-5ae9-b60c-8c55b5ead16a
+
+	measure 'USD ZAR' = CALCULATE ( MAX ( fx_latest[zar_per_unit] ), fx_latest[currency] = "USD" )
+		formatString: 0.00
+		lineageTag: 7004be21-dd84-5200-b4a1-908270ccf0ba
+
+	measure 'EUR ZAR' = CALCULATE ( MAX ( fx_latest[zar_per_unit] ), fx_latest[currency] = "EUR" )
+		formatString: 0.00
+		lineageTag: ebada004-1c2e-585f-83f6-68d4d16aaaed
+
+	measure 'GBP ZAR' = CALCULATE ( MAX ( fx_latest[zar_per_unit] ), fx_latest[currency] = "GBP" )
+		formatString: 0.00
+		lineageTag: 30445d17-f56e-53a8-a3f7-08c0df3484a7
+
+	measure 'CNY ZAR' = CALCULATE ( MAX ( fx_latest[zar_per_unit] ), fx_latest[currency] = "CNY" )
+		formatString: 0.000
+		lineageTag: 9fcdd7d7-e9b0-5c07-bc4b-ca11ade478b7
+
+	measure 'YTD Change' = AVERAGE ( fx_latest[pct_change_ytd] )
+		formatString: 0.0
+		lineageTag: 91c8b6aa-eaa9-5766-b69d-aa822ab7d2a9
+
+	measure 'YTD Bar Colour' = IF ( [YTD Change] > 0, "#D64545", "#2E9E5B" )
+		lineageTag: 47fbdc66-b32d-509b-91cd-a84f0f5991c3
+
+	column currency
+		dataType: string
+		lineageTag: a9601fc0-2893-544f-9cab-4df43bbfc629
+		summarizeBy: none
+		sourceColumn: currency
+
+		annotation SummarizationSetBy = User
+
+	column currency_name
+		dataType: string
+		lineageTag: b27de212-721b-564d-bd6d-7030cba595d9
+		summarizeBy: none
+		sourceColumn: currency_name
+
+		annotation SummarizationSetBy = User
+
+	column rate_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 1fe627be-1f69-5163-935d-7241ab42681e
+		summarizeBy: none
+		sourceColumn: rate_date
+
+		annotation SummarizationSetBy = User
+
+	column zar_per_unit
+		dataType: double
+		formatString: 0.0000
+		lineageTag: 67f4280f-1587-53c9-8df5-44d8b22bf7e4
+		summarizeBy: none
+		sourceColumn: zar_per_unit
+
+		annotation SummarizationSetBy = User
+
+	column pct_change_1d
+		dataType: double
+		lineageTag: 4987825c-1908-5f60-9e47-1b6d3363334f
+		summarizeBy: none
+		sourceColumn: pct_change_1d
+
+		annotation SummarizationSetBy = User
+
+	column pct_change_1m
+		dataType: double
+		lineageTag: ae3f76bf-6bd0-5da6-a5ed-cc0ff016d98b
+		summarizeBy: none
+		sourceColumn: pct_change_1m
+
+		annotation SummarizationSetBy = User
+
+	column pct_change_ytd
+		dataType: double
+		lineageTag: 2b39b286-8f84-54b9-88e3-771a4df07838
+		summarizeBy: none
+		sourceColumn: pct_change_ytd
+
+		annotation SummarizationSetBy = User
+
+	column pct_change_1y
+		dataType: double
+		lineageTag: ab971ab6-b859-525d-9f60-17c5f68fd0fd
+		summarizeBy: none
+		sourceColumn: pct_change_1y
+
+		annotation SummarizationSetBy = User
+
+	column high_52w
+		dataType: double
+		formatString: 0.0000
+		lineageTag: eeb409e8-a659-5036-b345-96b8270bcab8
+		summarizeBy: none
+		sourceColumn: high_52w
+
+		annotation SummarizationSetBy = User
+
+	column low_52w
+		dataType: double
+		formatString: 0.0000
+		lineageTag: 4defd752-303c-5066-8ad9-278f17887be3
+		summarizeBy: none
+		sourceColumn: low_52w
+
+		annotation SummarizationSetBy = User
+
+	column volatility_30d_pct
+		dataType: double
+		lineageTag: 4162cfaf-2c38-5d93-8414-1773090400ba
+		summarizeBy: none
+		sourceColumn: volatility_30d_pct
+
+		annotation SummarizationSetBy = User
+
+	partition fx_latest = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents("https://raw.githubusercontent.com/Khoro2001/sa-rand-fx-pipeline/main/data/gold/fx_latest.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Promoted, {"currency", "currency_name", "rate_date", "zar_per_unit", "pct_change_1d", "pct_change_1m", "pct_change_ytd", "pct_change_1y", "high_52w", "low_52w", "volatility_30d_pct"}, MissingField.UseNull),
+				    Blanks = Table.ReplaceValue(Selected, "", null, Replacer.ReplaceValue, Table.ColumnNames(Selected)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"currency", type text}, {"currency_name", type text}, {"rate_date", type date}, {"zar_per_unit", type number}, {"pct_change_1d", type number}, {"pct_change_1m", type number}, {"pct_change_ytd", type number}, {"pct_change_1y", type number}, {"high_52w", type number}, {"low_52w", type number}, {"volatility_30d_pct", type number}}, "en-US")
+				in
+				    Typed
+

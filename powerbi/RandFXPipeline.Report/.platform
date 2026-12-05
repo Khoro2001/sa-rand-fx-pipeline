@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "RandFXPipeline"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "1b3c564c-0c7c-59d3-aa17-caf1c406bfd7"
+  }
+}

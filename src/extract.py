@@ -124,7 +124,7 @@ def extract(watermark: date | None, today: date, run_id: str) -> pd.DataFrame:
             records = fetch(s, e)
             save_bronze(records, s, e, run_id)
             called = True
-        frames.append(to_frame(records))
-    out = pd.concat(frames, ignore_index=True) if frames else to_frame([])
-    # The API also returns the last rate before each requested start date; keep only what was asked for.
-    return out[out["rate_date"] >= start].reset_index(drop=True)
+        frame = to_frame(records)
+        # The API also returns the last rate before each window's start date; keep only what was asked for.
+        frames.append(frame[frame["rate_date"] >= s])
+    return pd.concat(frames, ignore_index=True) if frames else to_frame([])

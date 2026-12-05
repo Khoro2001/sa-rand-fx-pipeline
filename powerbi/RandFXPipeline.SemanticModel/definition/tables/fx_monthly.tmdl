@@ -1,0 +1,93 @@
+table fx_monthly
+	lineageTag: 8398f9a7-6376-57ad-9fd3-432220364815
+
+	column currency
+		dataType: string
+		lineageTag: 95e43cf9-8da9-5fb8-a69f-5fd8f9cf074a
+		summarizeBy: none
+		sourceColumn: currency
+
+		annotation SummarizationSetBy = User
+
+	column month
+		dataType: dateTime
+		formatString: yyyy-mm
+		lineageTag: b554321e-26b7-5d11-b62c-dd9ba79b8c7a
+		summarizeBy: none
+		sourceColumn: month
+
+		annotation SummarizationSetBy = User
+
+	column avg_rate
+		dataType: double
+		formatString: 0.0000
+		lineageTag: d9de2eed-5c16-5722-9886-14ba2b1b9978
+		summarizeBy: none
+		sourceColumn: avg_rate
+
+		annotation SummarizationSetBy = User
+
+	column open_rate
+		dataType: double
+		formatString: 0.0000
+		lineageTag: b8e24c9e-5cab-5c16-887f-cefe3944cc77
+		summarizeBy: none
+		sourceColumn: open_rate
+
+		annotation SummarizationSetBy = User
+
+	column close_rate
+		dataType: double
+		formatString: 0.0000
+		lineageTag: adcc0fde-837d-5863-b54e-85b7cb3fff81
+		summarizeBy: none
+		sourceColumn: close_rate
+
+		annotation SummarizationSetBy = User
+
+	column high_rate
+		dataType: double
+		formatString: 0.0000
+		lineageTag: 733bcc80-7ab9-5bfd-9733-1fda9d1cbb6d
+		summarizeBy: none
+		sourceColumn: high_rate
+
+		annotation SummarizationSetBy = User
+
+	column low_rate
+		dataType: double
+		formatString: 0.0000
+		lineageTag: 0a52af01-7cb0-592f-9ecb-e24236efa81a
+		summarizeBy: none
+		sourceColumn: low_rate
+
+		annotation SummarizationSetBy = User
+
+	column trading_days
+		dataType: int64
+		lineageTag: c9aba5cd-2029-55ea-ae18-fe1183552ca5
+		summarizeBy: none
+		sourceColumn: trading_days
+
+		annotation SummarizationSetBy = User
+
+	column pct_change_mom
+		dataType: double
+		lineageTag: aacfbded-bb44-5c04-88e6-7ce1eb2028eb
+		summarizeBy: none
+		sourceColumn: pct_change_mom
+
+		annotation SummarizationSetBy = User
+
+	partition fx_monthly = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents("https://raw.githubusercontent.com/Khoro2001/sa-rand-fx-pipeline/main/data/gold/fx_monthly.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Promoted, {"currency", "month", "avg_rate", "open_rate", "close_rate", "high_rate", "low_rate", "trading_days", "pct_change_mom"}, MissingField.UseNull),
+				    Blanks = Table.ReplaceValue(Selected, "", null, Replacer.ReplaceValue, Table.ColumnNames(Selected)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"currency", type text}, {"month", type date}, {"avg_rate", type number}, {"open_rate", type number}, {"close_rate", type number}, {"high_rate", type number}, {"low_rate", type number}, {"trading_days", Int64.Type}, {"pct_change_mom", type number}}, "en-US")
+				in
+				    Typed
+

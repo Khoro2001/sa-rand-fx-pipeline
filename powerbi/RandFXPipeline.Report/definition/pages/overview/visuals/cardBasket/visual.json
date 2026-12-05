@@ -1,0 +1,60 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.0.0/schema.json",
+  "name": "cardBasket",
+  "position": {
+    "x": 1068,
+    "y": 16,
+    "z": 5000,
+    "width": 192,
+    "height": 64,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fx_basket"
+                    }
+                  },
+                  "Property": "Basket Index Latest"
+                }
+              },
+              "queryRef": "fx_basket.Basket Index Latest",
+              "nativeQueryRef": "Basket Index Latest"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Rand basket index'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,63 @@
+table dim_currency
+	lineageTag: fb44a617-75fb-5497-aa8c-3904f0b43c9f
+
+	column currency
+		dataType: string
+		lineageTag: 13d26b17-5328-53c0-9257-c92968e9a177
+		summarizeBy: none
+		sourceColumn: currency
+
+		annotation SummarizationSetBy = User
+
+	column currency_name
+		dataType: string
+		lineageTag: c2fad7e5-b059-57ca-8fd1-2fe3e3a47317
+		summarizeBy: none
+		sourceColumn: currency_name
+
+		annotation SummarizationSetBy = User
+
+	column country_or_region
+		dataType: string
+		lineageTag: a31b7ec0-4faf-5516-b298-977dd784984f
+		summarizeBy: none
+		sourceColumn: country_or_region
+
+		annotation SummarizationSetBy = User
+
+	column region
+		dataType: string
+		lineageTag: 79826ffd-0298-5da8-838e-c0d60b024d69
+		summarizeBy: none
+		sourceColumn: region
+
+		annotation SummarizationSetBy = User
+
+	column in_basket
+		dataType: boolean
+		lineageTag: d7163772-1d23-5b31-a132-f8f68365f6c1
+		summarizeBy: none
+		sourceColumn: in_basket
+
+		annotation SummarizationSetBy = User
+
+	column why_it_matters
+		dataType: string
+		lineageTag: 85ed05a3-f45d-5614-a2f4-c81d357b03c6
+		summarizeBy: none
+		sourceColumn: why_it_matters
+
+		annotation SummarizationSetBy = User
+
+	partition dim_currency = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents("https://raw.githubusercontent.com/Khoro2001/sa-rand-fx-pipeline/main/data/gold/dim_currency.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Promoted, {"currency", "currency_name", "country_or_region", "region", "in_basket", "why_it_matters"}, MissingField.UseNull),
+				    Blanks = Table.ReplaceValue(Selected, "", null, Replacer.ReplaceValue, Table.ColumnNames(Selected)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"currency", type text}, {"currency_name", type text}, {"country_or_region", type text}, {"region", type text}, {"in_basket", type logical}, {"why_it_matters", type text}}, "en-US")
+				in
+				    Typed
+

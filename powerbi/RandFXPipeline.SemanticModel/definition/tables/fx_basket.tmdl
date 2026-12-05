@@ -1,0 +1,40 @@
+table fx_basket
+	lineageTag: 82ab46b3-653a-577b-b0f3-757fec86257a
+
+	measure 'Basket Index' = AVERAGE ( fx_basket[basket_index] )
+		formatString: 0.0
+		lineageTag: 3f2cb9a0-dc9d-5fb8-b460-a013c481e2cf
+
+	measure 'Basket Index Latest' = VAR d = MAX ( fx_basket[rate_date] ) RETURN CALCULATE ( [Basket Index], fx_basket[rate_date] = d )
+		formatString: 0.0
+		lineageTag: c19cc21f-545e-5e76-bb5c-d25f46a3325f
+
+	column rate_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 3edb2bac-cdf8-55a9-9b9f-1a33535cff2a
+		summarizeBy: none
+		sourceColumn: rate_date
+
+		annotation SummarizationSetBy = User
+
+	column basket_index
+		dataType: double
+		lineageTag: 6b71e1c3-ffb0-5922-b737-43bb8002a753
+		summarizeBy: none
+		sourceColumn: basket_index
+
+		annotation SummarizationSetBy = User
+
+	partition fx_basket = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents("https://raw.githubusercontent.com/Khoro2001/sa-rand-fx-pipeline/main/data/gold/fx_basket.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Promoted, {"rate_date", "basket_index"}, MissingField.UseNull),
+				    Blanks = Table.ReplaceValue(Selected, "", null, Replacer.ReplaceValue, Table.ColumnNames(Selected)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"rate_date", type date}, {"basket_index", type number}}, "en-US")
+				in
+				    Typed
+

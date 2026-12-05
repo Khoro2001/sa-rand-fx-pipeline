@@ -1,0 +1,156 @@
+table pipeline_runs
+	lineageTag: 7c968dfd-bc1d-5ee6-9d0e-b9ec91b65aed
+
+	measure Runs = COUNTROWS ( pipeline_runs )
+		formatString: 0
+		lineageTag: b440eaa8-1741-5ef9-8009-2edfce332ff5
+
+	measure 'Success Rate' = DIVIDE ( CALCULATE ( COUNTROWS ( pipeline_runs ), pipeline_runs[status] = "success" ), [Runs] )
+		formatString: 0%
+		lineageTag: a03a8265-9889-59e4-8506-b5b9eb78b687
+
+	measure 'Rows in Silver' = VAR r = MAX ( pipeline_runs[finished_at_utc] ) RETURN CALCULATE ( MAX ( pipeline_runs[total_rows] ), pipeline_runs[finished_at_utc] = r )
+		formatString: #,0
+		lineageTag: 3a2d0932-cb02-51f6-8677-55169df1b9a7
+
+	column run_id
+		dataType: string
+		lineageTag: 2be1302d-5967-565e-ad7c-b804edbff730
+		summarizeBy: none
+		sourceColumn: run_id
+
+		annotation SummarizationSetBy = User
+
+	column started_at_utc
+		dataType: string
+		lineageTag: 040bf24e-224b-59cb-ae97-87a6f32fe39a
+		summarizeBy: none
+		sourceColumn: started_at_utc
+
+		annotation SummarizationSetBy = User
+
+	column finished_at_utc
+		dataType: string
+		lineageTag: 7b0082ba-62d4-5c6a-bd25-59bf471cdbb0
+		summarizeBy: none
+		sourceColumn: finished_at_utc
+
+		annotation SummarizationSetBy = User
+
+	column duration_s
+		dataType: double
+		lineageTag: fe07ae03-80ec-5cac-853e-b6da8f6905f6
+		summarizeBy: none
+		sourceColumn: duration_s
+
+		annotation SummarizationSetBy = User
+
+	column status
+		dataType: string
+		lineageTag: 4c45cbcd-7b84-5a14-9b19-0a4dbc750e99
+		summarizeBy: none
+		sourceColumn: status
+
+		annotation SummarizationSetBy = User
+
+	column extract_from
+		dataType: dateTime
+		lineageTag: d5a8ec50-f6d6-5031-9bb6-0839a68dc7f5
+		summarizeBy: none
+		sourceColumn: extract_from
+
+		annotation SummarizationSetBy = User
+
+	column rows_extracted
+		dataType: int64
+		lineageTag: 6305cda8-792f-542b-ba80-b0986f415e10
+		summarizeBy: none
+		sourceColumn: rows_extracted
+
+		annotation SummarizationSetBy = User
+
+	column rows_inserted
+		dataType: int64
+		lineageTag: 0f6e4458-3bb1-5e1e-aa0c-e77cef4b4fc0
+		summarizeBy: none
+		sourceColumn: rows_inserted
+
+		annotation SummarizationSetBy = User
+
+	column rows_updated
+		dataType: int64
+		lineageTag: f03988c3-b0df-53e4-9116-d6926c0ee40c
+		summarizeBy: none
+		sourceColumn: rows_updated
+
+		annotation SummarizationSetBy = User
+
+	column rows_unchanged
+		dataType: int64
+		lineageTag: 03129f32-b0cc-5007-bb62-b99f84b93ac6
+		summarizeBy: none
+		sourceColumn: rows_unchanged
+
+		annotation SummarizationSetBy = User
+
+	column total_rows
+		dataType: int64
+		formatString: #,0
+		lineageTag: 09adb360-5fe2-5fc0-92c8-19b750272a52
+		summarizeBy: none
+		sourceColumn: total_rows
+
+		annotation SummarizationSetBy = User
+
+	column latest_rate_date
+		dataType: dateTime
+		lineageTag: 2d2c2468-7a04-533b-af06-5870cac2a3d5
+		summarizeBy: none
+		sourceColumn: latest_rate_date
+
+		annotation SummarizationSetBy = User
+
+	column checks_passed
+		dataType: int64
+		lineageTag: 9386c962-b9a0-5449-8c78-8e16292ef831
+		summarizeBy: none
+		sourceColumn: checks_passed
+
+		annotation SummarizationSetBy = User
+
+	column checks_total
+		dataType: int64
+		lineageTag: 9512d459-832d-564d-87cc-552df7ca9e1c
+		summarizeBy: none
+		sourceColumn: checks_total
+
+		annotation SummarizationSetBy = User
+
+	column warnings
+		dataType: int64
+		lineageTag: 56b42e21-e3a9-510e-a6ef-bc0701ab9084
+		summarizeBy: none
+		sourceColumn: warnings
+
+		annotation SummarizationSetBy = User
+
+	column error
+		dataType: string
+		lineageTag: c97b0c06-ebd5-5784-bd83-80a032377f00
+		summarizeBy: none
+		sourceColumn: error
+
+		annotation SummarizationSetBy = User
+
+	partition pipeline_runs = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents("https://raw.githubusercontent.com/Khoro2001/sa-rand-fx-pipeline/main/data/logs/pipeline_runs.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Selected = Table.SelectColumns(Promoted, {"run_id", "started_at_utc", "finished_at_utc", "duration_s", "status", "extract_from", "rows_extracted", "rows_inserted", "rows_updated", "rows_unchanged", "total_rows", "latest_rate_date", "checks_passed", "checks_total", "warnings", "error"}, MissingField.UseNull),
+				    Blanks = Table.ReplaceValue(Selected, "", null, Replacer.ReplaceValue, Table.ColumnNames(Selected)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"run_id", type text}, {"started_at_utc", type text}, {"finished_at_utc", type text}, {"duration_s", type number}, {"status", type text}, {"extract_from", type date}, {"rows_extracted", Int64.Type}, {"rows_inserted", Int64.Type}, {"rows_updated", Int64.Type}, {"rows_unchanged", Int64.Type}, {"total_rows", Int64.Type}, {"latest_rate_date", type date}, {"checks_passed", Int64.Type}, {"checks_total", Int64.Type}, {"warnings", Int64.Type}, {"error", type text}}, "en-US")
+				in
+				    Typed
+

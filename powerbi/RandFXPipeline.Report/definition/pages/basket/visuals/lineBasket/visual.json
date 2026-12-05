@@ -1,0 +1,78 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.0.0/schema.json",
+  "name": "lineBasket",
+  "position": {
+    "x": 20,
+    "y": 20,
+    "z": 0,
+    "width": 1240,
+    "height": 680,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fx_basket"
+                    }
+                  },
+                  "Property": "rate_date"
+                }
+              },
+              "queryRef": "fx_basket.rate_date",
+              "nativeQueryRef": "rate_date"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fx_basket"
+                    }
+                  },
+                  "Property": "Basket Index"
+                }
+              },
+              "queryRef": "fx_basket.Basket Index",
+              "nativeQueryRef": "Basket Index"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Rand basket index: equal-weighted USD, EUR, GBP, CNY and JPY (100 = first day of the series; higher = weaker rand)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
