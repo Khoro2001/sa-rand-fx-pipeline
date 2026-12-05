@@ -1,0 +1,28 @@
+{
+  "as_of": "2026-12-04",
+  "usd_zar": 17.4883,
+  "usd_zar_change_1d_pct": 0.82,
+  "usd_zar_change_ytd_pct": 5.68,
+  "usd_zar_change_1y_pct": 2.99,
+  "eur_zar": 18.889,
+  "gbp_zar": 22.6449,
+  "cny_zar": 2.6217,
+  "basket_index": 193.72,
+  "basket_base_date": "2010-01-04",
+  "basket_change_ytd_pct": 3.54,
+  "rand_strongest_against_ytd": "EUR",
+  "rand_weakest_against_ytd": "CNY",
+  "history_start": "2010-01-04",
+  "rows_in_silver": 39015,
+  "last_run": {
+    "run_id": "20261205T172747Z-0640a5",
+    "finished_at_utc": "2026-12-05T17:28:12+00:00",
+    "status": "success",
+    "rows_inserted": 39015,
+    "rows_updated": 0,
+    "total_rows": 39015,
+    "checks_passed": 8,
+    "checks_total": 9,
+    "warnings": 1
+  }
+}

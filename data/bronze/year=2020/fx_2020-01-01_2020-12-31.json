@@ -1,0 +1,13941 @@
+{
+"run_id": "20261205T172747Z-0640a5",
+"requested_from": "2020-01-01",
+"requested_to": "2020-12-31",
+"provider": "ECB",
+"base": "ZAR",
+"records": [
+{
+"date": "2019-12-31",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.10138
+},
+{
+"date": "2019-12-31",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28622
+},
+{
+"date": "2019-12-31",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.068795
+},
+{
+"date": "2019-12-31",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.49568
+},
+{
+"date": "2019-12-31",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.063382
+},
+{
+"date": "2019-12-31",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.053926
+},
+{
+"date": "2019-12-31",
+"base": "ZAR",
+"quote": "INR",
+"rate": 5.0824
+},
+{
+"date": "2019-12-31",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.7288
+},
+{
+"date": "2019-12-31",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.071204
+},
+{
+"date": "2020-01-02",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.10163
+},
+{
+"date": "2020-01-02",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.2849
+},
+{
+"date": "2020-01-02",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.068986
+},
+{
+"date": "2020-01-02",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.49491
+},
+{
+"date": "2020-01-02",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.063494
+},
+{
+"date": "2020-01-02",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.05386
+},
+{
+"date": "2020-01-02",
+"base": "ZAR",
+"quote": "INR",
+"rate": 5.0736
+},
+{
+"date": "2020-01-02",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.7304
+},
+{
+"date": "2020-01-02",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.071068
+},
+{
+"date": "2020-01-03",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.10068
+},
+{
+"date": "2020-01-03",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28433
+},
+{
+"date": "2020-01-03",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.068081
+},
+{
+"date": "2020-01-03",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.48807
+},
+{
+"date": "2020-01-03",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.062805
+},
+{
+"date": "2020-01-03",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.053457
+},
+{
+"date": "2020-01-03",
+"base": "ZAR",
+"quote": "INR",
+"rate": 5.025
+},
+{
+"date": "2020-01-03",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.5706
+},
+{
+"date": "2020-01-03",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.070009
+},
+{
+"date": "2020-01-06",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.10108
+},
+{
+"date": "2020-01-06",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28508
+},
+{
+"date": "2020-01-06",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.06804
+},
+{
+"date": "2020-01-06",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.48944
+},
+{
+"date": "2020-01-06",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.06271
+},
+{
+"date": "2020-01-06",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.053438
+},
+{
+"date": "2020-01-06",
+"base": "ZAR",
+"quote": "INR",
+"rate": 5.0492
+},
+{
+"date": "2020-01-06",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.5891
+},
+{
+"date": "2020-01-06",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.070197
+},
+{
+"date": "2020-01-07",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.10174
+},
+{
+"date": "2020-01-07",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28565
+},
+{
+"date": "2020-01-07",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.06793
+},
+{
+"date": "2020-01-07",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.4856
+},
+{
+"date": "2020-01-07",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.062608
+},
+{
+"date": "2020-01-07",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.053331
+},
+{
+"date": "2020-01-07",
+"base": "ZAR",
+"quote": "INR",
+"rate": 5.0252
+},
+{
+"date": "2020-01-07",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.585
+},
+{
+"date": "2020-01-07",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.069946
+},
+{
+"date": "2020-01-08",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.10239
+},
+{
+"date": "2020-01-08",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28509
+},
+{
+"date": "2020-01-08",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.068232
+},
+{
+"date": "2020-01-08",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.48799
+},
+{
+"date": "2020-01-08",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.063225
+},
+{
+"date": "2020-01-08",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.053658
+},
+{
+"date": "2020-01-08",
+"base": "ZAR",
+"quote": "INR",
+"rate": 5.0396
+},
+{
+"date": "2020-01-08",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.6413
+},
+{
+"date": "2020-01-08",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.070274
+},
+{
+"date": "2020-01-09",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.10259
+},
+{
+"date": "2020-01-09",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28633
+},
+{
+"date": "2020-01-09",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.068475
+},
+{
+"date": "2020-01-09",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.48791
+},
+{
+"date": "2020-01-09",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.063356
+},
+{
+"date": "2020-01-09",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.054033
+},
+{
+"date": "2020-01-09",
+"base": "ZAR",
+"quote": "INR",
+"rate": 5.0154
+},
+{
+"date": "2020-01-09",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.7003
+},
+{
+"date": "2020-01-09",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.070388
+},
+{
+"date": "2020-01-10",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.10205
+},
+{
+"date": "2020-01-10",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28585
+},
+{
+"date": "2020-01-10",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.068459
+},
+{
+"date": "2020-01-10",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.48566
+},
+{
+"date": "2020-01-10",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.063259
+},
+{
+"date": "2020-01-10",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.05365
+},
+{
+"date": "2020-01-10",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.9779
+},
+{
+"date": "2020-01-10",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.6923
+},
+{
+"date": "2020-01-10",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.07016
+},
+{
+"date": "2020-01-13",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.10076
+},
+{
+"date": "2020-01-13",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28654
+},
+{
+"date": "2020-01-13",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.067591
+},
+{
+"date": "2020-01-13",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.47951
+},
+{
+"date": "2020-01-13",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.06252
+},
+{
+"date": "2020-01-13",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.053617
+},
+{
+"date": "2020-01-13",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.928
+},
+{
+"date": "2020-01-13",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.6431
+},
+{
+"date": "2020-01-13",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.06956
+},
+{
+"date": "2020-01-14",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.10052
+},
+{
+"date": "2020-01-14",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28736
+},
+{
+"date": "2020-01-14",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.067179
+},
+{
+"date": "2020-01-14",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.47753
+},
+{
+"date": "2020-01-14",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.062393
+},
+{
+"date": "2020-01-14",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.05342
+},
+{
+"date": "2020-01-14",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.9121
+},
+{
+"date": "2020-01-14",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.6319
+},
+{
+"date": "2020-01-14",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.06935
+},
+{
+"date": "2020-01-15",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.10104
+},
+{
+"date": "2020-01-15",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28929
+},
+{
+"date": "2020-01-15",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.067102
+},
+{
+"date": "2020-01-15",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.47901
+},
+{
+"date": "2020-01-15",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.062415
+},
+{
+"date": "2020-01-15",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.053479
+},
+{
+"date": "2020-01-15",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.9234
+},
+{
+"date": "2020-01-15",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.6415
+},
+{
+"date": "2020-01-15",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.069543
+},
+{
+"date": "2020-01-16",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.099951
+},
+{
+"date": "2020-01-16",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28853
+},
+{
+"date": "2020-01-16",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.066607
+},
+{
+"date": "2020-01-16",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.47657
+},
+{
+"date": "2020-01-16",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.062024
+},
+{
+"date": "2020-01-16",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.053012
+},
+{
+"date": "2020-01-16",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.9136
+},
+{
+"date": "2020-01-16",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.6165
+},
+{
+"date": "2020-01-16",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.069274
+},
+{
+"date": "2020-01-17",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.1004
+},
+{
+"date": "2020-01-17",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28889
+},
+{
+"date": "2020-01-17",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.066857
+},
+{
+"date": "2020-01-17",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.47444
+},
+{
+"date": "2020-01-17",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.062273
+},
+{
+"date": "2020-01-17",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.052998
+},
+{
+"date": "2020-01-17",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.9169
+},
+{
+"date": "2020-01-17",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.6167
+},
+{
+"date": "2020-01-17",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.069173
+},
+{
+"date": "2020-01-20",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.10031
+},
+{
+"date": "2020-01-20",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28787
+},
+{
+"date": "2020-01-20",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.066671
+},
+{
+"date": "2020-01-20",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.47261
+},
+{
+"date": "2020-01-20",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.062094
+},
+{
+"date": "2020-01-20",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.052951
+},
+{
+"date": "2020-01-20",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.892
+},
+{
+"date": "2020-01-20",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.5842
+},
+{
+"date": "2020-01-20",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.068832
+},
+{
+"date": "2020-01-21",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.10054
+},
+{
+"date": "2020-01-21",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.29
+},
+{
+"date": "2020-01-21",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.066769
+},
+{
+"date": "2020-01-21",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.4769
+},
+{
+"date": "2020-01-21",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.062151
+},
+{
+"date": "2020-01-21",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.052847
+},
+{
+"date": "2020-01-21",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.9183
+},
+{
+"date": "2020-01-21",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.6017
+},
+{
+"date": "2020-01-21",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.069081
+},
+{
+"date": "2020-01-22",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.10131
+},
+{
+"date": "2020-01-22",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.29099
+},
+{
+"date": "2020-01-22",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.067336
+},
+{
+"date": "2020-01-22",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.47906
+},
+{
+"date": "2020-01-22",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.062598
+},
+{
+"date": "2020-01-22",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.052861
+},
+{
+"date": "2020-01-22",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.9369
+},
+{
+"date": "2020-01-22",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.6326
+},
+{
+"date": "2020-01-22",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.069408
+},
+{
+"date": "2020-01-23",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.10125
+},
+{
+"date": "2020-01-23",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28998
+},
+{
+"date": "2020-01-23",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.067297
+},
+{
+"date": "2020-01-23",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.4821
+},
+{
+"date": "2020-01-23",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.062695
+},
+{
+"date": "2020-01-23",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.052976
+},
+{
+"date": "2020-01-23",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.9589
+},
+{
+"date": "2020-01-23",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.6174
+},
+{
+"date": "2020-01-23",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.069535
+},
+{
+"date": "2020-01-24",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.10169
+},
+{
+"date": "2020-01-24",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.29059
+},
+{
+"date": "2020-01-24",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.067547
+},
+{
+"date": "2020-01-24",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.48245
+},
+{
+"date": "2020-01-24",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.063058
+},
+{
+"date": "2020-01-24",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.053166
+},
+{
+"date": "2020-01-24",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.9607
+},
+{
+"date": "2020-01-24",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.6275
+},
+{
+"date": "2020-01-24",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.069584
+},
+{
+"date": "2020-01-27",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.10155
+},
+{
+"date": "2020-01-27",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28964
+},
+{
+"date": "2020-01-27",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.066627
+},
+{
+"date": "2020-01-27",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.4767
+},
+{
+"date": "2020-01-27",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.062332
+},
+{
+"date": "2020-01-27",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.052582
+},
+{
+"date": "2020-01-27",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.9082
+},
+{
+"date": "2020-01-27",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.4867
+},
+{
+"date": "2020-01-27",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.068721
+},
+{
+"date": "2020-01-28",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.10102
+},
+{
+"date": "2020-01-28",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28649
+},
+{
+"date": "2020-01-28",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.066376
+},
+{
+"date": "2020-01-28",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.47342
+},
+{
+"date": "2020-01-28",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.062016
+},
+{
+"date": "2020-01-28",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.052467
+},
+{
+"date": "2020-01-28",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.8654
+},
+{
+"date": "2020-01-28",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.4431
+},
+{
+"date": "2020-01-28",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.068248
+},
+{
+"date": "2020-01-29",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.10141
+},
+{
+"date": "2020-01-29",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28677
+},
+{
+"date": "2020-01-29",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.066756
+},
+{
+"date": "2020-01-29",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.4748
+},
+{
+"date": "2020-01-29",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.06222
+},
+{
+"date": "2020-01-29",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.052626
+},
+{
+"date": "2020-01-29",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.8791
+},
+{
+"date": "2020-01-29",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.4702
+},
+{
+"date": "2020-01-29",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.068449
+},
+{
+"date": "2020-01-30",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.10089
+},
+{
+"date": "2020-01-30",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28792
+},
+{
+"date": "2020-01-30",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.065715
+},
+{
+"date": "2020-01-30",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.47029
+},
+{
+"date": "2020-01-30",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.061473
+},
+{
+"date": "2020-01-30",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.05175
+},
+{
+"date": "2020-01-30",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.857
+},
+{
+"date": "2020-01-30",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.3786
+},
+{
+"date": "2020-01-30",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.067799
+},
+{
+"date": "2020-01-31",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.10002
+},
+{
+"date": "2020-01-31",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28597
+},
+{
+"date": "2020-01-31",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.064851
+},
+{
+"date": "2020-01-31",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.46491
+},
+{
+"date": "2020-01-31",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.060643
+},
+{
+"date": "2020-01-31",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.051046
+},
+{
+"date": "2020-01-31",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.7851
+},
+{
+"date": "2020-01-31",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.2984
+},
+{
+"date": "2020-01-31",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.067022
+},
+{
+"date": "2020-02-03",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.10025
+},
+{
+"date": "2020-02-03",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28622
+},
+{
+"date": "2020-02-03",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.064755
+},
+{
+"date": "2020-02-03",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.47135
+},
+{
+"date": "2020-02-03",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.060677
+},
+{
+"date": "2020-02-03",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.051439
+},
+{
+"date": "2020-02-03",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.7937
+},
+{
+"date": "2020-02-03",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.2874
+},
+{
+"date": "2020-02-03",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.067146
+},
+{
+"date": "2020-02-04",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.10069
+},
+{
+"date": "2020-02-04",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28607
+},
+{
+"date": "2020-02-04",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.065551
+},
+{
+"date": "2020-02-04",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.47346
+},
+{
+"date": "2020-02-04",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.061251
+},
+{
+"date": "2020-02-04",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.05199
+},
+{
+"date": "2020-02-04",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.8212
+},
+{
+"date": "2020-02-04",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.382
+},
+{
+"date": "2020-02-04",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.06767
+},
+{
+"date": "2020-02-05",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.10046
+},
+{
+"date": "2020-02-05",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.2873
+},
+{
+"date": "2020-02-05",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.066054
+},
+{
+"date": "2020-02-05",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.47371
+},
+{
+"date": "2020-02-05",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.061635
+},
+{
+"date": "2020-02-05",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.052047
+},
+{
+"date": "2020-02-05",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.8342
+},
+{
+"date": "2020-02-05",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.4541
+},
+{
+"date": "2020-02-05",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.06794
+},
+{
+"date": "2020-02-06",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.099872
+},
+{
+"date": "2020-02-06",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28555
+},
+{
+"date": "2020-02-06",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.065725
+},
+{
+"date": "2020-02-06",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.47032
+},
+{
+"date": "2020-02-06",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.061339
+},
+{
+"date": "2020-02-06",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.052037
+},
+{
+"date": "2020-02-06",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.8019
+},
+{
+"date": "2020-02-06",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.4141
+},
+{
+"date": "2020-02-06",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.067491
+},
+{
+"date": "2020-02-07",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.099979
+},
+{
+"date": "2020-02-07",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.2867
+},
+{
+"date": "2020-02-07",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.065193
+},
+{
+"date": "2020-02-07",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.46717
+},
+{
+"date": "2020-02-07",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.0609
+},
+{
+"date": "2020-02-07",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.051594
+},
+{
+"date": "2020-02-07",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.7723
+},
+{
+"date": "2020-02-07",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.339
+},
+{
+"date": "2020-02-07",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.066801
+},
+{
+"date": "2020-02-10",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.099359
+},
+{
+"date": "2020-02-10",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28649
+},
+{
+"date": "2020-02-10",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.064933
+},
+{
+"date": "2020-02-10",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.46406
+},
+{
+"date": "2020-02-10",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.060685
+},
+{
+"date": "2020-02-10",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.051356
+},
+{
+"date": "2020-02-10",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.7399
+},
+{
+"date": "2020-02-10",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.2931
+},
+{
+"date": "2020-02-10",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.066456
+},
+{
+"date": "2020-02-11",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.10017
+},
+{
+"date": "2020-02-11",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.2895
+},
+{
+"date": "2020-02-11",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.065711
+},
+{
+"date": "2020-02-11",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.46833
+},
+{
+"date": "2020-02-11",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.061603
+},
+{
+"date": "2020-02-11",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.051946
+},
+{
+"date": "2020-02-11",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.7862
+},
+{
+"date": "2020-02-11",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.3757
+},
+{
+"date": "2020-02-11",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.067153
+},
+{
+"date": "2020-02-12",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.1003
+},
+{
+"date": "2020-02-12",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.29322
+},
+{
+"date": "2020-02-12",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.066009
+},
+{
+"date": "2020-02-12",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.47172
+},
+{
+"date": "2020-02-12",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.062009
+},
+{
+"date": "2020-02-12",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.052124
+},
+{
+"date": "2020-02-12",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.8265
+},
+{
+"date": "2020-02-12",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.443
+},
+{
+"date": "2020-02-12",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.067677
+},
+{
+"date": "2020-02-13",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.10004
+},
+{
+"date": "2020-02-13",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.29249
+},
+{
+"date": "2020-02-13",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.065915
+},
+{
+"date": "2020-02-13",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.47045
+},
+{
+"date": "2020-02-13",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.061991
+},
+{
+"date": "2020-02-13",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.051685
+},
+{
+"date": "2020-02-13",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.8012
+},
+{
+"date": "2020-02-13",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.39
+},
+{
+"date": "2020-02-13",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.067366
+},
+{
+"date": "2020-02-14",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.10023
+},
+{
+"date": "2020-02-14",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.29122
+},
+{
+"date": "2020-02-14",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.066036
+},
+{
+"date": "2020-02-14",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.47013
+},
+{
+"date": "2020-02-14",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.062058
+},
+{
+"date": "2020-02-14",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.051637
+},
+{
+"date": "2020-02-14",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.8074
+},
+{
+"date": "2020-02-14",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.3918
+},
+{
+"date": "2020-02-14",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.067284
+},
+{
+"date": "2020-02-17",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.099503
+},
+{
+"date": "2020-02-17",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28834
+},
+{
+"date": "2020-02-17",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.065647
+},
+{
+"date": "2020-02-17",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.46667
+},
+{
+"date": "2020-02-17",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.061692
+},
+{
+"date": "2020-02-17",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.051351
+},
+{
+"date": "2020-02-17",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.7714
+},
+{
+"date": "2020-02-17",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.3445
+},
+{
+"date": "2020-02-17",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.066844
+},
+{
+"date": "2020-02-18",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.099483
+},
+{
+"date": "2020-02-18",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28877
+},
+{
+"date": "2020-02-18",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.06523
+},
+{
+"date": "2020-02-18",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.46521
+},
+{
+"date": "2020-02-18",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.061428
+},
+{
+"date": "2020-02-18",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.050976
+},
+{
+"date": "2020-02-18",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.7539
+},
+{
+"date": "2020-02-18",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.2915
+},
+{
+"date": "2020-02-18",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.066441
+},
+{
+"date": "2020-02-19",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.099997
+},
+{
+"date": "2020-02-19",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.2923
+},
+{
+"date": "2020-02-19",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.065795
+},
+{
+"date": "2020-02-19",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.46794
+},
+{
+"date": "2020-02-19",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.061948
+},
+{
+"date": "2020-02-19",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.051509
+},
+{
+"date": "2020-02-19",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.7845
+},
+{
+"date": "2020-02-19",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.3935
+},
+{
+"date": "2020-02-19",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.066904
+},
+{
+"date": "2020-02-20",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.099984
+},
+{
+"date": "2020-02-20",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.2905
+},
+{
+"date": "2020-02-20",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.065142
+},
+{
+"date": "2020-02-20",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.46505
+},
+{
+"date": "2020-02-20",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.061362
+},
+{
+"date": "2020-02-20",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.051446
+},
+{
+"date": "2020-02-20",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.7418
+},
+{
+"date": "2020-02-20",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.4163
+},
+{
+"date": "2020-02-20",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.06621
+},
+{
+"date": "2020-02-21",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.10041
+},
+{
+"date": "2020-02-21",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.29178
+},
+{
+"date": "2020-02-21",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.065106
+},
+{
+"date": "2020-02-21",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.46602
+},
+{
+"date": "2020-02-21",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.061363
+},
+{
+"date": "2020-02-21",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.051244
+},
+{
+"date": "2020-02-21",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.7712
+},
+{
+"date": "2020-02-21",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.4225
+},
+{
+"date": "2020-02-21",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.066278
+},
+{
+"date": "2020-02-24",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.10015
+},
+{
+"date": "2020-02-24",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.2902
+},
+{
+"date": "2020-02-24",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.064795
+},
+{
+"date": "2020-02-24",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.46519
+},
+{
+"date": "2020-02-24",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.061128
+},
+{
+"date": "2020-02-24",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.051245
+},
+{
+"date": "2020-02-24",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.7574
+},
+{
+"date": "2020-02-24",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.3671
+},
+{
+"date": "2020-02-24",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.066128
+},
+{
+"date": "2020-02-25",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.099861
+},
+{
+"date": "2020-02-25",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28891
+},
+{
+"date": "2020-02-25",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.06441
+},
+{
+"date": "2020-02-25",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.46186
+},
+{
+"date": "2020-02-25",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.060735
+},
+{
+"date": "2020-02-25",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.050793
+},
+{
+"date": "2020-02-25",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.7206
+},
+{
+"date": "2020-02-25",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.2834
+},
+{
+"date": "2020-02-25",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.065837
+},
+{
+"date": "2020-02-26",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.10067
+},
+{
+"date": "2020-02-26",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.29012
+},
+{
+"date": "2020-02-26",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.064453
+},
+{
+"date": "2020-02-26",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.46385
+},
+{
+"date": "2020-02-26",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.06077
+},
+{
+"date": "2020-02-26",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.051138
+},
+{
+"date": "2020-02-26",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.7352
+},
+{
+"date": "2020-02-26",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.3003
+},
+{
+"date": "2020-02-26",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.066087
+},
+{
+"date": "2020-02-27",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.098991
+},
+{
+"date": "2020-02-27",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.29079
+},
+{
+"date": "2020-02-27",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.063098
+},
+{
+"date": "2020-02-27",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.45608
+},
+{
+"date": "2020-02-27",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.059375
+},
+{
+"date": "2020-02-27",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.050466
+},
+{
+"date": "2020-02-27",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.6632
+},
+{
+"date": "2020-02-27",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.1524
+},
+{
+"date": "2020-02-27",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.065099
+},
+{
+"date": "2020-02-28",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.098707
+},
+{
+"date": "2020-02-28",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28797
+},
+{
+"date": "2020-02-28",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.062084
+},
+{
+"date": "2020-02-28",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.44842
+},
+{
+"date": "2020-02-28",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.058493
+},
+{
+"date": "2020-02-28",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.049903
+},
+{
+"date": "2020-02-28",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.6376
+},
+{
+"date": "2020-02-28",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.9817
+},
+{
+"date": "2020-02-28",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.064208
+},
+{
+"date": "2020-03-02",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.097576
+},
+{
+"date": "2020-03-02",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28667
+},
+{
+"date": "2020-03-02",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.061165
+},
+{
+"date": "2020-03-02",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.44471
+},
+{
+"date": "2020-03-02",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.057405
+},
+{
+"date": "2020-03-02",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.050007
+},
+{
+"date": "2020-03-02",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.645
+},
+{
+"date": "2020-03-02",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.8782
+},
+{
+"date": "2020-03-02",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.063845
+},
+{
+"date": "2020-03-03",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.097613
+},
+{
+"date": "2020-03-03",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28879
+},
+{
+"date": "2020-03-03",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.061451
+},
+{
+"date": "2020-03-03",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.44776
+},
+{
+"date": "2020-03-03",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.057722
+},
+{
+"date": "2020-03-03",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.050224
+},
+{
+"date": "2020-03-03",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.7002
+},
+{
+"date": "2020-03-03",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.9133
+},
+{
+"date": "2020-03-03",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.064169
+},
+{
+"date": "2020-03-04",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.098914
+},
+{
+"date": "2020-03-04",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.29535
+},
+{
+"date": "2020-03-04",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.062709
+},
+{
+"date": "2020-03-04",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.4536
+},
+{
+"date": "2020-03-04",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.058898
+},
+{
+"date": "2020-03-04",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.051153
+},
+{
+"date": "2020-03-04",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.8004
+},
+{
+"date": "2020-03-04",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.0431
+},
+{
+"date": "2020-03-04",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.065524
+},
+{
+"date": "2020-03-05",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.09793
+},
+{
+"date": "2020-03-05",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.29801
+},
+{
+"date": "2020-03-05",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.061726
+},
+{
+"date": "2020-03-05",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.44909
+},
+{
+"date": "2020-03-05",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.057888
+},
+{
+"date": "2020-03-05",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.050172
+},
+{
+"date": "2020-03-05",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.7557
+},
+{
+"date": "2020-03-05",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.9252
+},
+{
+"date": "2020-03-05",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.06476
+},
+{
+"date": "2020-03-06",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.095808
+},
+{
+"date": "2020-03-06",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.29548
+},
+{
+"date": "2020-03-06",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.059317
+},
+{
+"date": "2020-03-06",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.4398
+},
+{
+"date": "2020-03-06",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.056018
+},
+{
+"date": "2020-03-06",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.048828
+},
+{
+"date": "2020-03-06",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.6823
+},
+{
+"date": "2020-03-06",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.6706
+},
+{
+"date": "2020-03-06",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.063502
+},
+{
+"date": "2020-03-09",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.094752
+},
+{
+"date": "2020-03-09",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.29753
+},
+{
+"date": "2020-03-09",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.057923
+},
+{
+"date": "2020-03-09",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.43522
+},
+{
+"date": "2020-03-09",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.054675
+},
+{
+"date": "2020-03-09",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.047777
+},
+{
+"date": "2020-03-09",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.6452
+},
+{
+"date": "2020-03-09",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.4036
+},
+{
+"date": "2020-03-09",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.062636
+},
+{
+"date": "2020-03-10",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.09569
+},
+{
+"date": "2020-03-10",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.29319
+},
+{
+"date": "2020-03-10",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.058338
+},
+{
+"date": "2020-03-10",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.43635
+},
+{
+"date": "2020-03-10",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.055067
+},
+{
+"date": "2020-03-10",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.048121
+},
+{
+"date": "2020-03-10",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.6317
+},
+{
+"date": "2020-03-10",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.5337
+},
+{
+"date": "2020-03-10",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.062722
+},
+{
+"date": "2020-03-11",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.095491
+},
+{
+"date": "2020-03-11",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.29036
+},
+{
+"date": "2020-03-11",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.05816
+},
+{
+"date": "2020-03-11",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.43273
+},
+{
+"date": "2020-03-11",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.054915
+},
+{
+"date": "2020-03-11",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.048155
+},
+{
+"date": "2020-03-11",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.5866
+},
+{
+"date": "2020-03-11",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.5102
+},
+{
+"date": "2020-03-11",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.062252
+},
+{
+"date": "2020-03-12",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.095822
+},
+{
+"date": "2020-03-12",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.29863
+},
+{
+"date": "2020-03-12",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.057193
+},
+{
+"date": "2020-03-12",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.42764
+},
+{
+"date": "2020-03-12",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.054216
+},
+{
+"date": "2020-03-12",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.048048
+},
+{
+"date": "2020-03-12",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.5253
+},
+{
+"date": "2020-03-12",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.3346
+},
+{
+"date": "2020-03-12",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.060939
+},
+{
+"date": "2020-03-13",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.098664
+},
+{
+"date": "2020-03-13",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.29036
+},
+{
+"date": "2020-03-13",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.059185
+},
+{
+"date": "2020-03-13",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.43288
+},
+{
+"date": "2020-03-13",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.055793
+},
+{
+"date": "2020-03-13",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.049695
+},
+{
+"date": "2020-03-13",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.5681
+},
+{
+"date": "2020-03-13",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.6455
+},
+{
+"date": "2020-03-13",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.061952
+},
+{
+"date": "2020-03-16",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.098049
+},
+{
+"date": "2020-03-16",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.29839
+},
+{
+"date": "2020-03-16",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.056821
+},
+{
+"date": "2020-03-16",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.42215
+},
+{
+"date": "2020-03-16",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.053879
+},
+{
+"date": "2020-03-16",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.048985
+},
+{
+"date": "2020-03-16",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.4616
+},
+{
+"date": "2020-03-16",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.3448
+},
+{
+"date": "2020-03-16",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.060112
+},
+{
+"date": "2020-03-17",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.10032
+},
+{
+"date": "2020-03-17",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.30326
+},
+{
+"date": "2020-03-17",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.057936
+},
+{
+"date": "2020-03-17",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.42293
+},
+{
+"date": "2020-03-17",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.054858
+},
+{
+"date": "2020-03-17",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.049824
+},
+{
+"date": "2020-03-17",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.4746
+},
+{
+"date": "2020-03-17",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.4458
+},
+{
+"date": "2020-03-17",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.060245
+},
+{
+"date": "2020-03-18",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.10003
+},
+{
+"date": "2020-03-18",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.3024
+},
+{
+"date": "2020-03-18",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.056814
+},
+{
+"date": "2020-03-18",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41441
+},
+{
+"date": "2020-03-18",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.053872
+},
+{
+"date": "2020-03-18",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.049665
+},
+{
+"date": "2020-03-18",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.371
+},
+{
+"date": "2020-03-18",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.3451
+},
+{
+"date": "2020-03-18",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.058904
+},
+{
+"date": "2020-03-19",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.099759
+},
+{
+"date": "2020-03-19",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.29998
+},
+{
+"date": "2020-03-19",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.056397
+},
+{
+"date": "2020-03-19",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.4114
+},
+{
+"date": "2020-03-19",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.053533
+},
+{
+"date": "2020-03-19",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.049778
+},
+{
+"date": "2020-03-19",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3437
+},
+{
+"date": "2020-03-19",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.3506
+},
+{
+"date": "2020-03-19",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.057821
+},
+{
+"date": "2020-03-20",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.098451
+},
+{
+"date": "2020-03-20",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.29135
+},
+{
+"date": "2020-03-20",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.056966
+},
+{
+"date": "2020-03-20",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41009
+},
+{
+"date": "2020-03-20",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.054017
+},
+{
+"date": "2020-03-20",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.049171
+},
+{
+"date": "2020-03-20",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3465
+},
+{
+"date": "2020-03-20",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.394
+},
+{
+"date": "2020-03-20",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.057836
+},
+{
+"date": "2020-03-23",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.097749
+},
+{
+"date": "2020-03-23",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28743
+},
+{
+"date": "2020-03-23",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055696
+},
+{
+"date": "2020-03-23",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40173
+},
+{
+"date": "2020-03-23",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.052593
+},
+{
+"date": "2020-03-23",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.048896
+},
+{
+"date": "2020-03-23",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3192
+},
+{
+"date": "2020-03-23",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.2643
+},
+{
+"date": "2020-03-23",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.056711
+},
+{
+"date": "2020-03-24",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.096014
+},
+{
+"date": "2020-03-24",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28894
+},
+{
+"date": "2020-03-24",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055422
+},
+{
+"date": "2020-03-24",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.4013
+},
+{
+"date": "2020-03-24",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.052424
+},
+{
+"date": "2020-03-24",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.048282
+},
+{
+"date": "2020-03-24",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3175
+},
+{
+"date": "2020-03-24",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.2903
+},
+{
+"date": "2020-03-24",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.056843
+},
+{
+"date": "2020-03-25",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.095465
+},
+{
+"date": "2020-03-25",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.29148
+},
+{
+"date": "2020-03-25",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.056251
+},
+{
+"date": "2020-03-25",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40771
+},
+{
+"date": "2020-03-25",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.053057
+},
+{
+"date": "2020-03-25",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.048548
+},
+{
+"date": "2020-03-25",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3877
+},
+{
+"date": "2020-03-25",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.4023
+},
+{
+"date": "2020-03-25",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.057444
+},
+{
+"date": "2020-03-26",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.094849
+},
+{
+"date": "2020-03-26",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28622
+},
+{
+"date": "2020-03-26",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055535
+},
+{
+"date": "2020-03-26",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40565
+},
+{
+"date": "2020-03-26",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.052224
+},
+{
+"date": "2020-03-26",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.047705
+},
+{
+"date": "2020-03-26",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3103
+},
+{
+"date": "2020-03-26",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.2762
+},
+{
+"date": "2020-03-26",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.057347
+},
+{
+"date": "2020-03-27",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.094145
+},
+{
+"date": "2020-03-27",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28904
+},
+{
+"date": "2020-03-27",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.054706
+},
+{
+"date": "2020-03-27",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40273
+},
+{
+"date": "2020-03-27",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051702
+},
+{
+"date": "2020-03-27",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046399
+},
+{
+"date": "2020-03-27",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.2845
+},
+{
+"date": "2020-03-27",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.1712
+},
+{
+"date": "2020-03-27",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.056754
+},
+{
+"date": "2020-03-30",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.091345
+},
+{
+"date": "2020-03-30",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28644
+},
+{
+"date": "2020-03-30",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.053582
+},
+{
+"date": "2020-03-30",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.39707
+},
+{
+"date": "2020-03-30",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.050688
+},
+{
+"date": "2020-03-30",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.045061
+},
+{
+"date": "2020-03-30",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.2324
+},
+{
+"date": "2020-03-30",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.0491
+},
+{
+"date": "2020-03-30",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.055929
+},
+{
+"date": "2020-03-31",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.091624
+},
+{
+"date": "2020-03-31",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.29068
+},
+{
+"date": "2020-03-31",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.053979
+},
+{
+"date": "2020-03-31",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.39666
+},
+{
+"date": "2020-03-31",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.050996
+},
+{
+"date": "2020-03-31",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.045204
+},
+{
+"date": "2020-03-31",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.2275
+},
+{
+"date": "2020-03-31",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.0634
+},
+{
+"date": "2020-03-31",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.055871
+},
+{
+"date": "2020-04-01",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.091817
+},
+{
+"date": "2020-04-01",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.29168
+},
+{
+"date": "2020-04-01",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.053728
+},
+{
+"date": "2020-04-01",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.39494
+},
+{
+"date": "2020-04-01",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.05086
+},
+{
+"date": "2020-04-01",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.044991
+},
+{
+"date": "2020-04-01",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.2519
+},
+{
+"date": "2020-04-01",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 5.9786
+},
+{
+"date": "2020-04-01",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.05562
+},
+{
+"date": "2020-04-02",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.089062
+},
+{
+"date": "2020-04-02",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28261
+},
+{
+"date": "2020-04-02",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.052292
+},
+{
+"date": "2020-04-02",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.38354
+},
+{
+"date": "2020-04-02",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.049561
+},
+{
+"date": "2020-04-02",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.043484
+},
+{
+"date": "2020-04-02",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.1298
+},
+{
+"date": "2020-04-02",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 5.8017
+},
+{
+"date": "2020-04-02",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.054052
+},
+{
+"date": "2020-04-03",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.088846
+},
+{
+"date": "2020-04-03",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28076
+},
+{
+"date": "2020-04-03",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.052047
+},
+{
+"date": "2020-04-03",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.37739
+},
+{
+"date": "2020-04-03",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.049348
+},
+{
+"date": "2020-04-03",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.043352
+},
+{
+"date": "2020-04-03",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.0572
+},
+{
+"date": "2020-04-03",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 5.7787
+},
+{
+"date": "2020-04-03",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.053222
+},
+{
+"date": "2020-04-06",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.087406
+},
+{
+"date": "2020-04-06",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28033
+},
+{
+"date": "2020-04-06",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.051883
+},
+{
+"date": "2020-04-06",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.37595
+},
+{
+"date": "2020-04-06",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.049132
+},
+{
+"date": "2020-04-06",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.043138
+},
+{
+"date": "2020-04-06",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.034
+},
+{
+"date": "2020-04-06",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 5.775
+},
+{
+"date": "2020-04-06",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.053018
+},
+{
+"date": "2020-04-07",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.087961
+},
+{
+"date": "2020-04-07",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28362
+},
+{
+"date": "2020-04-07",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.052953
+},
+{
+"date": "2020-04-07",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.38432
+},
+{
+"date": "2020-04-07",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.050041
+},
+{
+"date": "2020-04-07",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.044082
+},
+{
+"date": "2020-04-07",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.1159
+},
+{
+"date": "2020-04-07",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 5.9323
+},
+{
+"date": "2020-04-07",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.054469
+},
+{
+"date": "2020-04-08",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.089038
+},
+{
+"date": "2020-04-08",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28712
+},
+{
+"date": "2020-04-08",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.05342
+},
+{
+"date": "2020-04-08",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.38871
+},
+{
+"date": "2020-04-08",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.050601
+},
+{
+"date": "2020-04-08",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.044503
+},
+{
+"date": "2020-04-08",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.1935
+},
+{
+"date": "2020-04-08",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 5.9892
+},
+{
+"date": "2020-04-08",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.055009
+},
+{
+"date": "2020-04-09",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.088826
+},
+{
+"date": "2020-04-09",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28493
+},
+{
+"date": "2020-04-09",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.053762
+},
+{
+"date": "2020-04-09",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.39061
+},
+{
+"date": "2020-04-09",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.050921
+},
+{
+"date": "2020-04-09",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.044589
+},
+{
+"date": "2020-04-09",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.2227
+},
+{
+"date": "2020-04-09",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.0255
+},
+{
+"date": "2020-04-09",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.055336
+},
+{
+"date": "2020-04-14",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.085586
+},
+{
+"date": "2020-04-14",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28256
+},
+{
+"date": "2020-04-14",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.052648
+},
+{
+"date": "2020-04-14",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.38634
+},
+{
+"date": "2020-04-14",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.049936
+},
+{
+"date": "2020-04-14",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.043571
+},
+{
+"date": "2020-04-14",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.1694
+},
+{
+"date": "2020-04-14",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 5.8755
+},
+{
+"date": "2020-04-14",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.054745
+},
+{
+"date": "2020-04-15",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.084742
+},
+{
+"date": "2020-04-15",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.27979
+},
+{
+"date": "2020-04-15",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.051603
+},
+{
+"date": "2020-04-15",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.37719
+},
+{
+"date": "2020-04-15",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.048987
+},
+{
+"date": "2020-04-15",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.042807
+},
+{
+"date": "2020-04-15",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.0862
+},
+{
+"date": "2020-04-15",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 5.7373
+},
+{
+"date": "2020-04-15",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.05341
+},
+{
+"date": "2020-04-16",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.085318
+},
+{
+"date": "2020-04-16",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28161
+},
+{
+"date": "2020-04-16",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.051963
+},
+{
+"date": "2020-04-16",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.38044
+},
+{
+"date": "2020-04-16",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.049414
+},
+{
+"date": "2020-04-16",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.04307
+},
+{
+"date": "2020-04-16",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.1362
+},
+{
+"date": "2020-04-16",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 5.7873
+},
+{
+"date": "2020-04-16",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.053802
+},
+{
+"date": "2020-04-17",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.083919
+},
+{
+"date": "2020-04-17",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.27893
+},
+{
+"date": "2020-04-17",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.051639
+},
+{
+"date": "2020-04-17",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.37727
+},
+{
+"date": "2020-04-17",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.04911
+},
+{
+"date": "2020-04-17",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.042715
+},
+{
+"date": "2020-04-17",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.0789
+},
+{
+"date": "2020-04-17",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 5.739
+},
+{
+"date": "2020-04-17",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.053333
+},
+{
+"date": "2020-04-20",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.083962
+},
+{
+"date": "2020-04-20",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28239
+},
+{
+"date": "2020-04-20",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.051689
+},
+{
+"date": "2020-04-20",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.37751
+},
+{
+"date": "2020-04-20",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.049143
+},
+{
+"date": "2020-04-20",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.042923
+},
+{
+"date": "2020-04-20",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.086
+},
+{
+"date": "2020-04-20",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 5.7552
+},
+{
+"date": "2020-04-20",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.05337
+},
+{
+"date": "2020-04-21",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.083875
+},
+{
+"date": "2020-04-21",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.2799
+},
+{
+"date": "2020-04-21",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.05109
+},
+{
+"date": "2020-04-21",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.37351
+},
+{
+"date": "2020-04-21",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.048578
+},
+{
+"date": "2020-04-21",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.042807
+},
+{
+"date": "2020-04-21",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.0503
+},
+{
+"date": "2020-04-21",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 5.654
+},
+{
+"date": "2020-04-21",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.052644
+},
+{
+"date": "2020-04-22",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.084138
+},
+{
+"date": "2020-04-22",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28308
+},
+{
+"date": "2020-04-22",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.051479
+},
+{
+"date": "2020-04-22",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.37651
+},
+{
+"date": "2020-04-22",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.048921
+},
+{
+"date": "2020-04-22",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.043011
+},
+{
+"date": "2020-04-22",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.0687
+},
+{
+"date": "2020-04-22",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 5.7242
+},
+{
+"date": "2020-04-22",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.053162
+},
+{
+"date": "2020-04-23",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.082353
+},
+{
+"date": "2020-04-23",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.28557
+},
+{
+"date": "2020-04-23",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.051165
+},
+{
+"date": "2020-04-23",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.37121
+},
+{
+"date": "2020-04-23",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.048678
+},
+{
+"date": "2020-04-23",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.042447
+},
+{
+"date": "2020-04-23",
+"base": "ZAR",
+"quote": "INR",
+"rate": 3.9887
+},
+{
+"date": "2020-04-23",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 5.6345
+},
+{
+"date": "2020-04-23",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.052436
+},
+{
+"date": "2020-04-24",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.082641
+},
+{
+"date": "2020-04-24",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.29328
+},
+{
+"date": "2020-04-24",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.051337
+},
+{
+"date": "2020-04-24",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.37292
+},
+{
+"date": "2020-04-24",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.048776
+},
+{
+"date": "2020-04-24",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.042678
+},
+{
+"date": "2020-04-24",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.0175
+},
+{
+"date": "2020-04-24",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 5.6687
+},
+{
+"date": "2020-04-24",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.052678
+},
+{
+"date": "2020-04-27",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.082284
+},
+{
+"date": "2020-04-27",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.29557
+},
+{
+"date": "2020-04-27",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.051722
+},
+{
+"date": "2020-04-27",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.37656
+},
+{
+"date": "2020-04-27",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.048993
+},
+{
+"date": "2020-04-27",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.042753
+},
+{
+"date": "2020-04-27",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.0478
+},
+{
+"date": "2020-04-27",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 5.694
+},
+{
+"date": "2020-04-27",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.053168
+},
+{
+"date": "2020-04-28",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.082469
+},
+{
+"date": "2020-04-28",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.30064
+},
+{
+"date": "2020-04-28",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.05217
+},
+{
+"date": "2020-04-28",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.37936
+},
+{
+"date": "2020-04-28",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.049282
+},
+{
+"date": "2020-04-28",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.042914
+},
+{
+"date": "2020-04-28",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.0669
+},
+{
+"date": "2020-04-28",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 5.7197
+},
+{
+"date": "2020-04-28",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.053604
+},
+{
+"date": "2020-04-29",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.083343
+},
+{
+"date": "2020-04-29",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.29683
+},
+{
+"date": "2020-04-29",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.052898
+},
+{
+"date": "2020-04-29",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.38393
+},
+{
+"date": "2020-04-29",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.050041
+},
+{
+"date": "2020-04-29",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.043725
+},
+{
+"date": "2020-04-29",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.1044
+},
+{
+"date": "2020-04-29",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 5.7807
+},
+{
+"date": "2020-04-29",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.054254
+},
+{
+"date": "2020-04-30",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.084437
+},
+{
+"date": "2020-04-30",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.29793
+},
+{
+"date": "2020-04-30",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.053711
+},
+{
+"date": "2020-04-30",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.39001
+},
+{
+"date": "2020-04-30",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.050872
+},
+{
+"date": "2020-04-30",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.04421
+},
+{
+"date": "2020-04-30",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.1517
+},
+{
+"date": "2020-04-30",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 5.8945
+},
+{
+"date": "2020-04-30",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.055328
+},
+{
+"date": "2020-05-04",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.083472
+},
+{
+"date": "2020-05-04",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.29806
+},
+{
+"date": "2020-05-04",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.051725
+},
+{
+"date": "2020-05-04",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.37894
+},
+{
+"date": "2020-05-04",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.049038
+},
+{
+"date": "2020-05-04",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.043103
+},
+{
+"date": "2020-05-04",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.0597
+},
+{
+"date": "2020-05-04",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 5.7296
+},
+{
+"date": "2020-05-04",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.053657
+},
+{
+"date": "2020-05-05",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.08454
+},
+{
+"date": "2020-05-05",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.29935
+},
+{
+"date": "2020-05-05",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.052885
+},
+{
+"date": "2020-05-05",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.38476
+},
+{
+"date": "2020-05-05",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.050247
+},
+{
+"date": "2020-05-05",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.043745
+},
+{
+"date": "2020-05-05",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.1274
+},
+{
+"date": "2020-05-05",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 5.814
+},
+{
+"date": "2020-05-05",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.054483
+},
+{
+"date": "2020-05-06",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.084974
+},
+{
+"date": "2020-05-06",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.30356
+},
+{
+"date": "2020-05-06",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.052492
+},
+{
+"date": "2020-05-06",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.38238
+},
+{
+"date": "2020-05-06",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.04985
+},
+{
+"date": "2020-05-06",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.043495
+},
+{
+"date": "2020-05-06",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.0868
+},
+{
+"date": "2020-05-06",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 5.7153
+},
+{
+"date": "2020-05-06",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.053873
+},
+{
+"date": "2020-05-07",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.08323
+},
+{
+"date": "2020-05-07",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31027
+},
+{
+"date": "2020-05-07",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.052467
+},
+{
+"date": "2020-05-07",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.38081
+},
+{
+"date": "2020-05-07",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.049826
+},
+{
+"date": "2020-05-07",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.043587
+},
+{
+"date": "2020-05-07",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.0742
+},
+{
+"date": "2020-05-07",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 5.7255
+},
+{
+"date": "2020-05-07",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.053727
+},
+{
+"date": "2020-05-08",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.083077
+},
+{
+"date": "2020-05-08",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31542
+},
+{
+"date": "2020-05-08",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.052653
+},
+{
+"date": "2020-05-08",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.38365
+},
+{
+"date": "2020-05-08",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.050008
+},
+{
+"date": "2020-05-08",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.043774
+},
+{
+"date": "2020-05-08",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.0987
+},
+{
+"date": "2020-05-08",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 5.7679
+},
+{
+"date": "2020-05-08",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.054223
+},
+{
+"date": "2020-05-11",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.083712
+},
+{
+"date": "2020-05-11",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31408
+},
+{
+"date": "2020-05-11",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.0527
+},
+{
+"date": "2020-05-11",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.38468
+},
+{
+"date": "2020-05-11",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.0501
+},
+{
+"date": "2020-05-11",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.044026
+},
+{
+"date": "2020-05-11",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.113
+},
+{
+"date": "2020-05-11",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 5.8196
+},
+{
+"date": "2020-05-11",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.054228
+},
+{
+"date": "2020-05-12",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.084228
+},
+{
+"date": "2020-05-12",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.3177
+},
+{
+"date": "2020-05-12",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.053298
+},
+{
+"date": "2020-05-12",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.38977
+},
+{
+"date": "2020-05-12",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.050663
+},
+{
+"date": "2020-05-12",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.044469
+},
+{
+"date": "2020-05-12",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.1338
+},
+{
+"date": "2020-05-12",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 5.9053
+},
+{
+"date": "2020-05-12",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.05501
+},
+{
+"date": "2020-05-13",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.083774
+},
+{
+"date": "2020-05-13",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31932
+},
+{
+"date": "2020-05-13",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.052854
+},
+{
+"date": "2020-05-13",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.38708
+},
+{
+"date": "2020-05-13",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.050203
+},
+{
+"date": "2020-05-13",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.044302
+},
+{
+"date": "2020-05-13",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.1108
+},
+{
+"date": "2020-05-13",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 5.8376
+},
+{
+"date": "2020-05-13",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.054596
+},
+{
+"date": "2020-05-14",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.083343
+},
+{
+"date": "2020-05-14",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31703
+},
+{
+"date": "2020-05-14",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.052133
+},
+{
+"date": "2020-05-14",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.38016
+},
+{
+"date": "2020-05-14",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.049594
+},
+{
+"date": "2020-05-14",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.043888
+},
+{
+"date": "2020-05-14",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.0465
+},
+{
+"date": "2020-05-14",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 5.7271
+},
+{
+"date": "2020-05-14",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.053522
+},
+{
+"date": "2020-05-15",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.083706
+},
+{
+"date": "2020-05-15",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31466
+},
+{
+"date": "2020-05-15",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.052366
+},
+{
+"date": "2020-05-15",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.38234
+},
+{
+"date": "2020-05-15",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.04981
+},
+{
+"date": "2020-05-15",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.044201
+},
+{
+"date": "2020-05-15",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.0839
+},
+{
+"date": "2020-05-15",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 5.7546
+},
+{
+"date": "2020-05-15",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.053785
+},
+{
+"date": "2020-05-18",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.084137
+},
+{
+"date": "2020-05-18",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31522
+},
+{
+"date": "2020-05-18",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.052892
+},
+{
+"date": "2020-05-18",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.38745
+},
+{
+"date": "2020-05-18",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.050273
+},
+{
+"date": "2020-05-18",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.04482
+},
+{
+"date": "2020-05-18",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.1296
+},
+{
+"date": "2020-05-18",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 5.8473
+},
+{
+"date": "2020-05-18",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.054456
+},
+{
+"date": "2020-05-19",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.083902
+},
+{
+"date": "2020-05-19",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31233
+},
+{
+"date": "2020-05-19",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.053258
+},
+{
+"date": "2020-05-19",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.38976
+},
+{
+"date": "2020-05-19",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.050088
+},
+{
+"date": "2020-05-19",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.044846
+},
+{
+"date": "2020-05-19",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.15
+},
+{
+"date": "2020-05-19",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 5.9104
+},
+{
+"date": "2020-05-19",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.054846
+},
+{
+"date": "2020-05-20",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.084318
+},
+{
+"date": "2020-05-20",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31724
+},
+{
+"date": "2020-05-20",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.053589
+},
+{
+"date": "2020-05-20",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.39395
+},
+{
+"date": "2020-05-20",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.050632
+},
+{
+"date": "2020-05-20",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.045244
+},
+{
+"date": "2020-05-20",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.1956
+},
+{
+"date": "2020-05-20",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 5.9721
+},
+{
+"date": "2020-05-20",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.055483
+},
+{
+"date": "2020-05-21",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.085005
+},
+{
+"date": "2020-05-21",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.3181
+},
+{
+"date": "2020-05-21",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.054065
+},
+{
+"date": "2020-05-21",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.39757
+},
+{
+"date": "2020-05-21",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.050871
+},
+{
+"date": "2020-05-21",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.045755
+},
+{
+"date": "2020-05-21",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.225
+},
+{
+"date": "2020-05-21",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.0241
+},
+{
+"date": "2020-05-21",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.055958
+},
+{
+"date": "2020-05-22",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.086733
+},
+{
+"date": "2020-05-22",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31618
+},
+{
+"date": "2020-05-22",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055025
+},
+{
+"date": "2020-05-22",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40419
+},
+{
+"date": "2020-05-22",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051955
+},
+{
+"date": "2020-05-22",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046532
+},
+{
+"date": "2020-05-22",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.298
+},
+{
+"date": "2020-05-22",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.0922
+},
+{
+"date": "2020-05-22",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.056651
+},
+{
+"date": "2020-05-25",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.086501
+},
+{
+"date": "2020-05-25",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31245
+},
+{
+"date": "2020-05-25",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.054962
+},
+{
+"date": "2020-05-25",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.4038
+},
+{
+"date": "2020-05-25",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051865
+},
+{
+"date": "2020-05-25",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046427
+},
+{
+"date": "2020-05-25",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.2941
+},
+{
+"date": "2020-05-25",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.0926
+},
+{
+"date": "2020-05-25",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.056585
+},
+{
+"date": "2020-05-26",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.086751
+},
+{
+"date": "2020-05-26",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31007
+},
+{
+"date": "2020-05-26",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055599
+},
+{
+"date": "2020-05-26",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41054
+},
+{
+"date": "2020-05-26",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.052452
+},
+{
+"date": "2020-05-26",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046618
+},
+{
+"date": "2020-05-26",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3497
+},
+{
+"date": "2020-05-26",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.1852
+},
+{
+"date": "2020-05-26",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.057566
+},
+{
+"date": "2020-05-27",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.086512
+},
+{
+"date": "2020-05-27",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.30645
+},
+{
+"date": "2020-05-27",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055751
+},
+{
+"date": "2020-05-27",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41092
+},
+{
+"date": "2020-05-27",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.052226
+},
+{
+"date": "2020-05-27",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046792
+},
+{
+"date": "2020-05-27",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3475
+},
+{
+"date": "2020-05-27",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.1929
+},
+{
+"date": "2020-05-27",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.057401
+},
+{
+"date": "2020-05-28",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.086592
+},
+{
+"date": "2020-05-28",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.30469
+},
+{
+"date": "2020-05-28",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055646
+},
+{
+"date": "2020-05-28",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41048
+},
+{
+"date": "2020-05-28",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.052088
+},
+{
+"date": "2020-05-28",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046738
+},
+{
+"date": "2020-05-28",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3475
+},
+{
+"date": "2020-05-28",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.1819
+},
+{
+"date": "2020-05-28",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.057381
+},
+{
+"date": "2020-05-29",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.085879
+},
+{
+"date": "2020-05-29",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.30712
+},
+{
+"date": "2020-05-29",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.05519
+},
+{
+"date": "2020-05-29",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40906
+},
+{
+"date": "2020-05-29",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051483
+},
+{
+"date": "2020-05-29",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.04638
+},
+{
+"date": "2020-05-29",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3298
+},
+{
+"date": "2020-05-29",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.1414
+},
+{
+"date": "2020-05-29",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.057331
+},
+{
+"date": "2020-06-01",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.084993
+},
+{
+"date": "2020-06-01",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.30556
+},
+{
+"date": "2020-06-01",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055084
+},
+{
+"date": "2020-06-01",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40892
+},
+{
+"date": "2020-06-01",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051548
+},
+{
+"date": "2020-06-01",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046225
+},
+{
+"date": "2020-06-01",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3269
+},
+{
+"date": "2020-06-01",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.1729
+},
+{
+"date": "2020-06-01",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.057301
+},
+{
+"date": "2020-06-02",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.084615
+},
+{
+"date": "2020-06-02",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.30868
+},
+{
+"date": "2020-06-02",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055724
+},
+{
+"date": "2020-06-02",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41199
+},
+{
+"date": "2020-06-02",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051879
+},
+{
+"date": "2020-06-02",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046216
+},
+{
+"date": "2020-06-02",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3599
+},
+{
+"date": "2020-06-02",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.2686
+},
+{
+"date": "2020-06-02",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.05797
+},
+{
+"date": "2020-06-03",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.085305
+},
+{
+"date": "2020-06-03",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.30388
+},
+{
+"date": "2020-06-03",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.056554
+},
+{
+"date": "2020-06-03",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41709
+},
+{
+"date": "2020-06-03",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.052399
+},
+{
+"date": "2020-06-03",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046669
+},
+{
+"date": "2020-06-03",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.428
+},
+{
+"date": "2020-06-03",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.3686
+},
+{
+"date": "2020-06-03",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.058655
+},
+{
+"date": "2020-06-04",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.085637
+},
+{
+"date": "2020-06-04",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.29985
+},
+{
+"date": "2020-06-04",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.056751
+},
+{
+"date": "2020-06-04",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.42127
+},
+{
+"date": "2020-06-04",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.052615
+},
+{
+"date": "2020-06-04",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.047188
+},
+{
+"date": "2020-06-04",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.4687
+},
+{
+"date": "2020-06-04",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.4443
+},
+{
+"date": "2020-06-04",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.059192
+},
+{
+"date": "2020-06-05",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.085037
+},
+{
+"date": "2020-06-05",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.30043
+},
+{
+"date": "2020-06-05",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.056943
+},
+{
+"date": "2020-06-05",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.42107
+},
+{
+"date": "2020-06-05",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.052405
+},
+{
+"date": "2020-06-05",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046875
+},
+{
+"date": "2020-06-05",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.4874
+},
+{
+"date": "2020-06-05",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.4861
+},
+{
+"date": "2020-06-05",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.059374
+},
+{
+"date": "2020-06-08",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.085122
+},
+{
+"date": "2020-06-08",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.29348
+},
+{
+"date": "2020-06-08",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.057224
+},
+{
+"date": "2020-06-08",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.42063
+},
+{
+"date": "2020-06-08",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.052687
+},
+{
+"date": "2020-06-08",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046983
+},
+{
+"date": "2020-06-08",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.4911
+},
+{
+"date": "2020-06-08",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.5021
+},
+{
+"date": "2020-06-08",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.059458
+},
+{
+"date": "2020-06-09",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.086098
+},
+{
+"date": "2020-06-09",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.29081
+},
+{
+"date": "2020-06-09",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.057004
+},
+{
+"date": "2020-06-09",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.42356
+},
+{
+"date": "2020-06-09",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.052928
+},
+{
+"date": "2020-06-09",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.04717
+},
+{
+"date": "2020-06-09",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.5152
+},
+{
+"date": "2020-06-09",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.4647
+},
+{
+"date": "2020-06-09",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.059777
+},
+{
+"date": "2020-06-10",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.086104
+},
+{
+"date": "2020-06-10",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.2931
+},
+{
+"date": "2020-06-10",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.05713
+},
+{
+"date": "2020-06-10",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.4263
+},
+{
+"date": "2020-06-10",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.053085
+},
+{
+"date": "2020-06-10",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.047226
+},
+{
+"date": "2020-06-10",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.5602
+},
+{
+"date": "2020-06-10",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.4849
+},
+{
+"date": "2020-06-10",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.060385
+},
+{
+"date": "2020-06-11",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.085807
+},
+{
+"date": "2020-06-11",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.29508
+},
+{
+"date": "2020-06-11",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055896
+},
+{
+"date": "2020-06-11",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41934
+},
+{
+"date": "2020-06-11",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.052254
+},
+{
+"date": "2020-06-11",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046854
+},
+{
+"date": "2020-06-11",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.4968
+},
+{
+"date": "2020-06-11",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.3499
+},
+{
+"date": "2020-06-11",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.059298
+},
+{
+"date": "2020-06-12",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.085309
+},
+{
+"date": "2020-06-12",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.29766
+},
+{
+"date": "2020-06-12",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055484
+},
+{
+"date": "2020-06-12",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.4149
+},
+{
+"date": "2020-06-12",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051869
+},
+{
+"date": "2020-06-12",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046502
+},
+{
+"date": "2020-06-12",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.4497
+},
+{
+"date": "2020-06-12",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.2896
+},
+{
+"date": "2020-06-12",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.058633
+},
+{
+"date": "2020-06-15",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.085271
+},
+{
+"date": "2020-06-15",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.30043
+},
+{
+"date": "2020-06-15",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055269
+},
+{
+"date": "2020-06-15",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41321
+},
+{
+"date": "2020-06-15",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051754
+},
+{
+"date": "2020-06-15",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046397
+},
+{
+"date": "2020-06-15",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.4264
+},
+{
+"date": "2020-06-15",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.2535
+},
+{
+"date": "2020-06-15",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.058239
+},
+{
+"date": "2020-06-16",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.084792
+},
+{
+"date": "2020-06-16",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.29944
+},
+{
+"date": "2020-06-16",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055668
+},
+{
+"date": "2020-06-16",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41576
+},
+{
+"date": "2020-06-16",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051943
+},
+{
+"date": "2020-06-16",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046422
+},
+{
+"date": "2020-06-16",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.4696
+},
+{
+"date": "2020-06-16",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.3054
+},
+{
+"date": "2020-06-16",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.058737
+},
+{
+"date": "2020-06-17",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.084727
+},
+{
+"date": "2020-06-17",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.30434
+},
+{
+"date": "2020-06-17",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055484
+},
+{
+"date": "2020-06-17",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41397
+},
+{
+"date": "2020-06-17",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.052005
+},
+{
+"date": "2020-06-17",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046517
+},
+{
+"date": "2020-06-17",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.4491
+},
+{
+"date": "2020-06-17",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.2744
+},
+{
+"date": "2020-06-17",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.058412
+},
+{
+"date": "2020-06-18",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.083734
+},
+{
+"date": "2020-06-18",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.30582
+},
+{
+"date": "2020-06-18",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.054609
+},
+{
+"date": "2020-06-18",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40723
+},
+{
+"date": "2020-06-18",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051194
+},
+{
+"date": "2020-06-18",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046089
+},
+{
+"date": "2020-06-18",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.386
+},
+{
+"date": "2020-06-18",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.1433
+},
+{
+"date": "2020-06-18",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.05745
+},
+{
+"date": "2020-06-19",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.08363
+},
+{
+"date": "2020-06-19",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.30873
+},
+{
+"date": "2020-06-19",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.054804
+},
+{
+"date": "2020-06-19",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.408
+},
+{
+"date": "2020-06-19",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.05143
+},
+{
+"date": "2020-06-19",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046546
+},
+{
+"date": "2020-06-19",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3896
+},
+{
+"date": "2020-06-19",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.1597
+},
+{
+"date": "2020-06-19",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.057653
+},
+{
+"date": "2020-06-22",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.083516
+},
+{
+"date": "2020-06-22",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.30372
+},
+{
+"date": "2020-06-22",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.054614
+},
+{
+"date": "2020-06-22",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40675
+},
+{
+"date": "2020-06-22",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051262
+},
+{
+"date": "2020-06-22",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046304
+},
+{
+"date": "2020-06-22",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3705
+},
+{
+"date": "2020-06-22",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.1458
+},
+{
+"date": "2020-06-22",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.05748
+},
+{
+"date": "2020-06-23",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.083567
+},
+{
+"date": "2020-06-23",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.30303
+},
+{
+"date": "2020-06-23",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.054977
+},
+{
+"date": "2020-06-23",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41056
+},
+{
+"date": "2020-06-23",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051356
+},
+{
+"date": "2020-06-23",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046544
+},
+{
+"date": "2020-06-23",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3878
+},
+{
+"date": "2020-06-23",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.2167
+},
+{
+"date": "2020-06-23",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.058125
+},
+{
+"date": "2020-06-24",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.083692
+},
+{
+"date": "2020-06-24",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.29919
+},
+{
+"date": "2020-06-24",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.05469
+},
+{
+"date": "2020-06-24",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40853
+},
+{
+"date": "2020-06-24",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051213
+},
+{
+"date": "2020-06-24",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046267
+},
+{
+"date": "2020-06-24",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3699
+},
+{
+"date": "2020-06-24",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.1609
+},
+{
+"date": "2020-06-24",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.057768
+},
+{
+"date": "2020-06-25",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.083748
+},
+{
+"date": "2020-06-25",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.30794
+},
+{
+"date": "2020-06-25",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.054581
+},
+{
+"date": "2020-06-25",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40643
+},
+{
+"date": "2020-06-25",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051313
+},
+{
+"date": "2020-06-25",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.04625
+},
+{
+"date": "2020-06-25",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3468
+},
+{
+"date": "2020-06-25",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.1704
+},
+{
+"date": "2020-06-25",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.05747
+},
+{
+"date": "2020-06-26",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.084175
+},
+{
+"date": "2020-06-26",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31267
+},
+{
+"date": "2020-06-26",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.054856
+},
+{
+"date": "2020-06-26",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40918
+},
+{
+"date": "2020-06-26",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.0516
+},
+{
+"date": "2020-06-26",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046737
+},
+{
+"date": "2020-06-26",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3768
+},
+{
+"date": "2020-06-26",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.1884
+},
+{
+"date": "2020-06-26",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.057859
+},
+{
+"date": "2020-06-29",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.084453
+},
+{
+"date": "2020-06-29",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31455
+},
+{
+"date": "2020-06-29",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.054921
+},
+{
+"date": "2020-06-29",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.411
+},
+{
+"date": "2020-06-29",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051477
+},
+{
+"date": "2020-06-29",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.047122
+},
+{
+"date": "2020-06-29",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3854
+},
+{
+"date": "2020-06-29",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.2323
+},
+{
+"date": "2020-06-29",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.058087
+},
+{
+"date": "2020-06-30",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.084063
+},
+{
+"date": "2020-06-30",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31435
+},
+{
+"date": "2020-06-30",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.054782
+},
+{
+"date": "2020-06-30",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40745
+},
+{
+"date": "2020-06-30",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051434
+},
+{
+"date": "2020-06-30",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.04693
+},
+{
+"date": "2020-06-30",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3525
+},
+{
+"date": "2020-06-30",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.206
+},
+{
+"date": "2020-06-30",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.057595
+},
+{
+"date": "2020-07-01",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.084319
+},
+{
+"date": "2020-07-01",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31596
+},
+{
+"date": "2020-07-01",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055044
+},
+{
+"date": "2020-07-01",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41025
+},
+{
+"date": "2020-07-01",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051831
+},
+{
+"date": "2020-07-01",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046871
+},
+{
+"date": "2020-07-01",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.386
+},
+{
+"date": "2020-07-01",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.2358
+},
+{
+"date": "2020-07-01",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.058051
+},
+{
+"date": "2020-07-02",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.085341
+},
+{
+"date": "2020-07-02",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31329
+},
+{
+"date": "2020-07-02",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055763
+},
+{
+"date": "2020-07-02",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41769
+},
+{
+"date": "2020-07-02",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.052369
+},
+{
+"date": "2020-07-02",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.04725
+},
+{
+"date": "2020-07-02",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.4175
+},
+{
+"date": "2020-07-02",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.3492
+},
+{
+"date": "2020-07-02",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.059104
+},
+{
+"date": "2020-07-03",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.08435
+},
+{
+"date": "2020-07-03",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.3135
+},
+{
+"date": "2020-07-03",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055397
+},
+{
+"date": "2020-07-03",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41359
+},
+{
+"date": "2020-07-03",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.052148
+},
+{
+"date": "2020-07-03",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046996
+},
+{
+"date": "2020-07-03",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3711
+},
+{
+"date": "2020-07-03",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.2933
+},
+{
+"date": "2020-07-03",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.058531
+},
+{
+"date": "2020-07-06",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.084198
+},
+{
+"date": "2020-07-06",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.30994
+},
+{
+"date": "2020-07-06",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055208
+},
+{
+"date": "2020-07-06",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41242
+},
+{
+"date": "2020-07-06",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051878
+},
+{
+"date": "2020-07-06",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046952
+},
+{
+"date": "2020-07-06",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3813
+},
+{
+"date": "2020-07-06",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.3177
+},
+{
+"date": "2020-07-06",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.058752
+},
+{
+"date": "2020-07-07",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.084294
+},
+{
+"date": "2020-07-07",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31466
+},
+{
+"date": "2020-07-07",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055171
+},
+{
+"date": "2020-07-07",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41101
+},
+{
+"date": "2020-07-07",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051838
+},
+{
+"date": "2020-07-07",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046732
+},
+{
+"date": "2020-07-07",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3785
+},
+{
+"date": "2020-07-07",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.304
+},
+{
+"date": "2020-07-07",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.058525
+},
+{
+"date": "2020-07-08",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.084758
+},
+{
+"date": "2020-07-08",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.3154
+},
+{
+"date": "2020-07-08",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055441
+},
+{
+"date": "2020-07-08",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41311
+},
+{
+"date": "2020-07-08",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.052184
+},
+{
+"date": "2020-07-08",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046926
+},
+{
+"date": "2020-07-08",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.4172
+},
+{
+"date": "2020-07-08",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.3347
+},
+{
+"date": "2020-07-08",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.058895
+},
+{
+"date": "2020-07-09",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.085159
+},
+{
+"date": "2020-07-09",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31737
+},
+{
+"date": "2020-07-09",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055766
+},
+{
+"date": "2020-07-09",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41549
+},
+{
+"date": "2020-07-09",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.052441
+},
+{
+"date": "2020-07-09",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.047016
+},
+{
+"date": "2020-07-09",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.4599
+},
+{
+"date": "2020-07-09",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.3805
+},
+{
+"date": "2020-07-09",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.059478
+},
+{
+"date": "2020-07-10",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.085112
+},
+{
+"date": "2020-07-10",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31794
+},
+{
+"date": "2020-07-10",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055661
+},
+{
+"date": "2020-07-10",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.4136
+},
+{
+"date": "2020-07-10",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.052386
+},
+{
+"date": "2020-07-10",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046923
+},
+{
+"date": "2020-07-10",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.4445
+},
+{
+"date": "2020-07-10",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.3115
+},
+{
+"date": "2020-07-10",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.059071
+},
+{
+"date": "2020-07-13",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.085639
+},
+{
+"date": "2020-07-13",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31885
+},
+{
+"date": "2020-07-13",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.056318
+},
+{
+"date": "2020-07-13",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41802
+},
+{
+"date": "2020-07-13",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.052708
+},
+{
+"date": "2020-07-13",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.047404
+},
+{
+"date": "2020-07-13",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.4915
+},
+{
+"date": "2020-07-13",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.3987
+},
+{
+"date": "2020-07-13",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.059712
+},
+{
+"date": "2020-07-14",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.085712
+},
+{
+"date": "2020-07-14",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31943
+},
+{
+"date": "2020-07-14",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.056052
+},
+{
+"date": "2020-07-14",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41841
+},
+{
+"date": "2020-07-14",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.05243
+},
+{
+"date": "2020-07-14",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.047595
+},
+{
+"date": "2020-07-14",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.497
+},
+{
+"date": "2020-07-14",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.4053
+},
+{
+"date": "2020-07-14",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.059639
+},
+{
+"date": "2020-07-15",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.086179
+},
+{
+"date": "2020-07-15",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.32218
+},
+{
+"date": "2020-07-15",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.057035
+},
+{
+"date": "2020-07-15",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.42301
+},
+{
+"date": "2020-07-15",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.052893
+},
+{
+"date": "2020-07-15",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.047889
+},
+{
+"date": "2020-07-15",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.5473
+},
+{
+"date": "2020-07-15",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.4662
+},
+{
+"date": "2020-07-15",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.060531
+},
+{
+"date": "2020-07-16",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.085908
+},
+{
+"date": "2020-07-16",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.32156
+},
+{
+"date": "2020-07-16",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.05672
+},
+{
+"date": "2020-07-16",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41992
+},
+{
+"date": "2020-07-16",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.052581
+},
+{
+"date": "2020-07-16",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.047783
+},
+{
+"date": "2020-07-16",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.5144
+},
+{
+"date": "2020-07-16",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.4276
+},
+{
+"date": "2020-07-16",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.060017
+},
+{
+"date": "2020-07-17",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.085881
+},
+{
+"date": "2020-07-17",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31937
+},
+{
+"date": "2020-07-17",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.056447
+},
+{
+"date": "2020-07-17",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41983
+},
+{
+"date": "2020-07-17",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.052495
+},
+{
+"date": "2020-07-17",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.047811
+},
+{
+"date": "2020-07-17",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.4972
+},
+{
+"date": "2020-07-17",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.4322
+},
+{
+"date": "2020-07-17",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.059991
+},
+{
+"date": "2020-07-20",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.085466
+},
+{
+"date": "2020-07-20",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.3212
+},
+{
+"date": "2020-07-20",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.056089
+},
+{
+"date": "2020-07-20",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41791
+},
+{
+"date": "2020-07-20",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.052244
+},
+{
+"date": "2020-07-20",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.04732
+},
+{
+"date": "2020-07-20",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.474
+},
+{
+"date": "2020-07-20",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.4067
+},
+{
+"date": "2020-07-20",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.059809
+},
+{
+"date": "2020-07-21",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.085559
+},
+{
+"date": "2020-07-21",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31999
+},
+{
+"date": "2020-07-21",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.056884
+},
+{
+"date": "2020-07-21",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.42362
+},
+{
+"date": "2020-07-21",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.052964
+},
+{
+"date": "2020-07-21",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.047697
+},
+{
+"date": "2020-07-21",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.5221
+},
+{
+"date": "2020-07-21",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.4987
+},
+{
+"date": "2020-07-21",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.060607
+},
+{
+"date": "2020-07-22",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.085157
+},
+{
+"date": "2020-07-22",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31617
+},
+{
+"date": "2020-07-22",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.056907
+},
+{
+"date": "2020-07-22",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.42739
+},
+{
+"date": "2020-07-22",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.052765
+},
+{
+"date": "2020-07-22",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.048081
+},
+{
+"date": "2020-07-22",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.553
+},
+{
+"date": "2020-07-22",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.5397
+},
+{
+"date": "2020-07-22",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.061091
+},
+{
+"date": "2020-07-23",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.084525
+},
+{
+"date": "2020-07-23",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.30969
+},
+{
+"date": "2020-07-23",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055832
+},
+{
+"date": "2020-07-23",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.42173
+},
+{
+"date": "2020-07-23",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.052028
+},
+{
+"date": "2020-07-23",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.047447
+},
+{
+"date": "2020-07-23",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.5045
+},
+{
+"date": "2020-07-23",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.4505
+},
+{
+"date": "2020-07-23",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.060192
+},
+{
+"date": "2020-07-24",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.08426
+},
+{
+"date": "2020-07-24",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31272
+},
+{
+"date": "2020-07-24",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.05521
+},
+{
+"date": "2020-07-24",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.4191
+},
+{
+"date": "2020-07-24",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051454
+},
+{
+"date": "2020-07-24",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046815
+},
+{
+"date": "2020-07-24",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.4696
+},
+{
+"date": "2020-07-24",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.3473
+},
+{
+"date": "2020-07-24",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.059727
+},
+{
+"date": "2020-07-27",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.085179
+},
+{
+"date": "2020-07-27",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31502
+},
+{
+"date": "2020-07-27",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.056045
+},
+{
+"date": "2020-07-27",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.42581
+},
+{
+"date": "2020-07-27",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051712
+},
+{
+"date": "2020-07-27",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.047233
+},
+{
+"date": "2020-07-27",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.5447
+},
+{
+"date": "2020-07-27",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.406
+},
+{
+"date": "2020-07-27",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.060813
+},
+{
+"date": "2020-07-28",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.084461
+},
+{
+"date": "2020-07-28",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31212
+},
+{
+"date": "2020-07-28",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055364
+},
+{
+"date": "2020-07-28",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.42221
+},
+{
+"date": "2020-07-28",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051463
+},
+{
+"date": "2020-07-28",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046815
+},
+{
+"date": "2020-07-28",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.514
+},
+{
+"date": "2020-07-28",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.3474
+},
+{
+"date": "2020-07-28",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.060299
+},
+{
+"date": "2020-07-29",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.084587
+},
+{
+"date": "2020-07-29",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31122
+},
+{
+"date": "2020-07-29",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055705
+},
+{
+"date": "2020-07-29",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.42463
+},
+{
+"date": "2020-07-29",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051741
+},
+{
+"date": "2020-07-29",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046766
+},
+{
+"date": "2020-07-29",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.5374
+},
+{
+"date": "2020-07-29",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.3787
+},
+{
+"date": "2020-07-29",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.060667
+},
+{
+"date": "2020-07-30",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.083453
+},
+{
+"date": "2020-07-30",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31049
+},
+{
+"date": "2020-07-30",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.054519
+},
+{
+"date": "2020-07-30",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41731
+},
+{
+"date": "2020-07-30",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.050743
+},
+{
+"date": "2020-07-30",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.045805
+},
+{
+"date": "2020-07-30",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.4624
+},
+{
+"date": "2020-07-30",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.2709
+},
+{
+"date": "2020-07-30",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.059588
+},
+{
+"date": "2020-07-31",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.082046
+},
+{
+"date": "2020-07-31",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.30463
+},
+{
+"date": "2020-07-31",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.053588
+},
+{
+"date": "2020-07-31",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41121
+},
+{
+"date": "2020-07-31",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.049761
+},
+{
+"date": "2020-07-31",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.044811
+},
+{
+"date": "2020-07-31",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.4106
+},
+{
+"date": "2020-07-31",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.1858
+},
+{
+"date": "2020-07-31",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.058957
+},
+{
+"date": "2020-08-03",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.08141
+},
+{
+"date": "2020-08-03",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.30267
+},
+{
+"date": "2020-08-03",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.053182
+},
+{
+"date": "2020-08-03",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40389
+},
+{
+"date": "2020-08-03",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.049315
+},
+{
+"date": "2020-08-03",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.04439
+},
+{
+"date": "2020-08-03",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3486
+},
+{
+"date": "2020-08-03",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.1402
+},
+{
+"date": "2020-08-03",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.057827
+},
+{
+"date": "2020-08-04",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.080511
+},
+{
+"date": "2020-08-04",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.30624
+},
+{
+"date": "2020-08-04",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.052524
+},
+{
+"date": "2020-08-04",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.401
+},
+{
+"date": "2020-08-04",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.048809
+},
+{
+"date": "2020-08-04",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.044092
+},
+{
+"date": "2020-08-04",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3138
+},
+{
+"date": "2020-08-04",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.0904
+},
+{
+"date": "2020-08-04",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.057424
+},
+{
+"date": "2020-08-05",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.080379
+},
+{
+"date": "2020-08-05",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.30512
+},
+{
+"date": "2020-08-05",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.052737
+},
+{
+"date": "2020-08-05",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40288
+},
+{
+"date": "2020-08-05",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.048967
+},
+{
+"date": "2020-08-05",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.0442
+},
+{
+"date": "2020-08-05",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3438
+},
+{
+"date": "2020-08-05",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.1389
+},
+{
+"date": "2020-08-05",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.058045
+},
+{
+"date": "2020-08-06",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.07942
+},
+{
+"date": "2020-08-06",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.30503
+},
+{
+"date": "2020-08-06",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.051812
+},
+{
+"date": "2020-08-06",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.39645
+},
+{
+"date": "2020-08-06",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.048157
+},
+{
+"date": "2020-08-06",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.043357
+},
+{
+"date": "2020-08-06",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.2746
+},
+{
+"date": "2020-08-06",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.0177
+},
+{
+"date": "2020-08-06",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.057032
+},
+{
+"date": "2020-08-07",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.079209
+},
+{
+"date": "2020-08-07",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.30554
+},
+{
+"date": "2020-08-07",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.052172
+},
+{
+"date": "2020-08-07",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.39712
+},
+{
+"date": "2020-08-07",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.048289
+},
+{
+"date": "2020-08-07",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.04364
+},
+{
+"date": "2020-08-07",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.28
+},
+{
+"date": "2020-08-07",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.0318
+},
+{
+"date": "2020-08-07",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.057063
+},
+{
+"date": "2020-08-10",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.078891
+},
+{
+"date": "2020-08-10",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.30557
+},
+{
+"date": "2020-08-10",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.051763
+},
+{
+"date": "2020-08-10",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.39339
+},
+{
+"date": "2020-08-10",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.047973
+},
+{
+"date": "2020-08-10",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.04325
+},
+{
+"date": "2020-08-10",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.227
+},
+{
+"date": "2020-08-10",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 5.9841
+},
+{
+"date": "2020-08-10",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.05643
+},
+{
+"date": "2020-08-11",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.079539
+},
+{
+"date": "2020-08-11",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31061
+},
+{
+"date": "2020-08-11",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.052084
+},
+{
+"date": "2020-08-11",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.39686
+},
+{
+"date": "2020-08-11",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.048482
+},
+{
+"date": "2020-08-11",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.043557
+},
+{
+"date": "2020-08-11",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.2597
+},
+{
+"date": "2020-08-11",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.0588
+},
+{
+"date": "2020-08-11",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.057126
+},
+{
+"date": "2020-08-12",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.080518
+},
+{
+"date": "2020-08-12",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31098
+},
+{
+"date": "2020-08-12",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.052439
+},
+{
+"date": "2020-08-12",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.39863
+},
+{
+"date": "2020-08-12",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.048757
+},
+{
+"date": "2020-08-12",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.044113
+},
+{
+"date": "2020-08-12",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.2931
+},
+{
+"date": "2020-08-12",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.1395
+},
+{
+"date": "2020-08-12",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.057392
+},
+{
+"date": "2020-08-13",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.080047
+},
+{
+"date": "2020-08-13",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.30894
+},
+{
+"date": "2020-08-13",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.052247
+},
+{
+"date": "2020-08-13",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.39818
+},
+{
+"date": "2020-08-13",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.048448
+},
+{
+"date": "2020-08-13",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.043784
+},
+{
+"date": "2020-08-13",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.2908
+},
+{
+"date": "2020-08-13",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.1326
+},
+{
+"date": "2020-08-13",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.057329
+},
+{
+"date": "2020-08-14",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.080171
+},
+{
+"date": "2020-08-14",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.30928
+},
+{
+"date": "2020-08-14",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.052173
+},
+{
+"date": "2020-08-14",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.39831
+},
+{
+"date": "2020-08-14",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.048515
+},
+{
+"date": "2020-08-14",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.043748
+},
+{
+"date": "2020-08-14",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.292
+},
+{
+"date": "2020-08-14",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.1134
+},
+{
+"date": "2020-08-14",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.057311
+},
+{
+"date": "2020-08-17",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.079729
+},
+{
+"date": "2020-08-17",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31033
+},
+{
+"date": "2020-08-17",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.052064
+},
+{
+"date": "2020-08-17",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.39785
+},
+{
+"date": "2020-08-17",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.048364
+},
+{
+"date": "2020-08-17",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.04383
+},
+{
+"date": "2020-08-17",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.2894
+},
+{
+"date": "2020-08-17",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.0934
+},
+{
+"date": "2020-08-17",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.057326
+},
+{
+"date": "2020-08-18",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.079397
+},
+{
+"date": "2020-08-18",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31271
+},
+{
+"date": "2020-08-18",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.052006
+},
+{
+"date": "2020-08-18",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.39781
+},
+{
+"date": "2020-08-18",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.048274
+},
+{
+"date": "2020-08-18",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.043628
+},
+{
+"date": "2020-08-18",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.2906
+},
+{
+"date": "2020-08-18",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.0603
+},
+{
+"date": "2020-08-18",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.057475
+},
+{
+"date": "2020-08-19",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.080065
+},
+{
+"date": "2020-08-19",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31735
+},
+{
+"date": "2020-08-19",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.05269
+},
+{
+"date": "2020-08-19",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40194
+},
+{
+"date": "2020-08-19",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.048737
+},
+{
+"date": "2020-08-19",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.044031
+},
+{
+"date": "2020-08-19",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.353
+},
+{
+"date": "2020-08-19",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.1282
+},
+{
+"date": "2020-08-19",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.058158
+},
+{
+"date": "2020-08-20",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.081044
+},
+{
+"date": "2020-08-20",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.32554
+},
+{
+"date": "2020-08-20",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.052837
+},
+{
+"date": "2020-08-20",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40162
+},
+{
+"date": "2020-08-20",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.048987
+},
+{
+"date": "2020-08-20",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.044173
+},
+{
+"date": "2020-08-20",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3594
+},
+{
+"date": "2020-08-20",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.1459
+},
+{
+"date": "2020-08-20",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.05805
+},
+{
+"date": "2020-08-21",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.081004
+},
+{
+"date": "2020-08-21",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.32471
+},
+{
+"date": "2020-08-21",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.052932
+},
+{
+"date": "2020-08-21",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40144
+},
+{
+"date": "2020-08-21",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.049267
+},
+{
+"date": "2020-08-21",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.044219
+},
+{
+"date": "2020-08-21",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3452
+},
+{
+"date": "2020-08-21",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.1352
+},
+{
+"date": "2020-08-21",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.057982
+},
+{
+"date": "2020-08-24",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.08202
+},
+{
+"date": "2020-08-24",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.3287
+},
+{
+"date": "2020-08-24",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.053642
+},
+{
+"date": "2020-08-24",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40824
+},
+{
+"date": "2020-08-24",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.049848
+},
+{
+"date": "2020-08-24",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.044951
+},
+{
+"date": "2020-08-24",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3753
+},
+{
+"date": "2020-08-24",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.244
+},
+{
+"date": "2020-08-24",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.059055
+},
+{
+"date": "2020-08-25",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.083157
+},
+{
+"date": "2020-08-25",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.33249
+},
+{
+"date": "2020-08-25",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.05428
+},
+{
+"date": "2020-08-25",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.4123
+},
+{
+"date": "2020-08-25",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.050484
+},
+{
+"date": "2020-08-25",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.045408
+},
+{
+"date": "2020-08-25",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.4282
+},
+{
+"date": "2020-08-25",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.3443
+},
+{
+"date": "2020-08-25",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.059641
+},
+{
+"date": "2020-08-26",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.082683
+},
+{
+"date": "2020-08-26",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.32989
+},
+{
+"date": "2020-08-26",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.054233
+},
+{
+"date": "2020-08-26",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41042
+},
+{
+"date": "2020-08-26",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.050506
+},
+{
+"date": "2020-08-26",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.045299
+},
+{
+"date": "2020-08-26",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.425
+},
+{
+"date": "2020-08-26",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.3304
+},
+{
+"date": "2020-08-26",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.059542
+},
+{
+"date": "2020-08-27",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.081343
+},
+{
+"date": "2020-08-27",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.3296
+},
+{
+"date": "2020-08-27",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.053676
+},
+{
+"date": "2020-08-27",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40606
+},
+{
+"date": "2020-08-27",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.049931
+},
+{
+"date": "2020-08-27",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.044691
+},
+{
+"date": "2020-08-27",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3573
+},
+{
+"date": "2020-08-27",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.2584
+},
+{
+"date": "2020-08-27",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.058949
+},
+{
+"date": "2020-08-28",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.081558
+},
+{
+"date": "2020-08-28",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.32997
+},
+{
+"date": "2020-08-28",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.054107
+},
+{
+"date": "2020-08-28",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41115
+},
+{
+"date": "2020-08-28",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.050294
+},
+{
+"date": "2020-08-28",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.044997
+},
+{
+"date": "2020-08-28",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3863
+},
+{
+"date": "2020-08-28",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.3064
+},
+{
+"date": "2020-08-28",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.059926
+},
+{
+"date": "2020-08-31",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.081237
+},
+{
+"date": "2020-08-31",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.32436
+},
+{
+"date": "2020-08-31",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.053981
+},
+{
+"date": "2020-08-31",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.4094
+},
+{
+"date": "2020-08-31",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.050103
+},
+{
+"date": "2020-08-31",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.044895
+},
+{
+"date": "2020-08-31",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3824
+},
+{
+"date": "2020-08-31",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.3365
+},
+{
+"date": "2020-08-31",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.059823
+},
+{
+"date": "2020-09-01",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.08143
+},
+{
+"date": "2020-09-01",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.32651
+},
+{
+"date": "2020-09-01",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.054472
+},
+{
+"date": "2020-09-01",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.4098
+},
+{
+"date": "2020-09-01",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.050136
+},
+{
+"date": "2020-09-01",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.044608
+},
+{
+"date": "2020-09-01",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3823
+},
+{
+"date": "2020-09-01",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.3632
+},
+{
+"date": "2020-09-01",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.060098
+},
+{
+"date": "2020-09-02",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.081198
+},
+{
+"date": "2020-09-02",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.32239
+},
+{
+"date": "2020-09-02",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.054224
+},
+{
+"date": "2020-09-02",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.4066
+},
+{
+"date": "2020-09-02",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.050212
+},
+{
+"date": "2020-09-02",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.044609
+},
+{
+"date": "2020-09-02",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3596
+},
+{
+"date": "2020-09-02",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.3268
+},
+{
+"date": "2020-09-02",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.059557
+},
+{
+"date": "2020-09-03",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.08189
+},
+{
+"date": "2020-09-03",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.32023
+},
+{
+"date": "2020-09-03",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.054408
+},
+{
+"date": "2020-09-03",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40797
+},
+{
+"date": "2020-09-03",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.05049
+},
+{
+"date": "2020-09-03",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.045004
+},
+{
+"date": "2020-09-03",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3857
+},
+{
+"date": "2020-09-03",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.3542
+},
+{
+"date": "2020-09-03",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.059644
+},
+{
+"date": "2020-09-04",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.083
+},
+{
+"date": "2020-09-04",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31983
+},
+{
+"date": "2020-09-04",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.054988
+},
+{
+"date": "2020-09-04",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41271
+},
+{
+"date": "2020-09-04",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.050948
+},
+{
+"date": "2020-09-04",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.045509
+},
+{
+"date": "2020-09-04",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.4161
+},
+{
+"date": "2020-09-04",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.4088
+},
+{
+"date": "2020-09-04",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.060333
+},
+{
+"date": "2020-09-07",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.082123
+},
+{
+"date": "2020-09-07",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31704
+},
+{
+"date": "2020-09-07",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.054686
+},
+{
+"date": "2020-09-07",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40874
+},
+{
+"date": "2020-09-07",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.050593
+},
+{
+"date": "2020-09-07",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.045451
+},
+{
+"date": "2020-09-07",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.394
+},
+{
+"date": "2020-09-07",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.354
+},
+{
+"date": "2020-09-07",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.059822
+},
+{
+"date": "2020-09-08",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.081417
+},
+{
+"date": "2020-09-08",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31708
+},
+{
+"date": "2020-09-08",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.054091
+},
+{
+"date": "2020-09-08",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40322
+},
+{
+"date": "2020-09-08",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.049992
+},
+{
+"date": "2020-09-08",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.045219
+},
+{
+"date": "2020-09-08",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3546
+},
+{
+"date": "2020-09-08",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.259
+},
+{
+"date": "2020-09-08",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.058915
+},
+{
+"date": "2020-09-09",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.08254
+},
+{
+"date": "2020-09-09",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31863
+},
+{
+"date": "2020-09-09",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.054841
+},
+{
+"date": "2020-09-09",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40896
+},
+{
+"date": "2020-09-09",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.05075
+},
+{
+"date": "2020-09-09",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046291
+},
+{
+"date": "2020-09-09",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3953
+},
+{
+"date": "2020-09-09",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.3463
+},
+{
+"date": "2020-09-09",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.059748
+},
+{
+"date": "2020-09-10",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.081985
+},
+{
+"date": "2020-09-10",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31682
+},
+{
+"date": "2020-09-10",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.05421
+},
+{
+"date": "2020-09-10",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40797
+},
+{
+"date": "2020-09-10",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.050353
+},
+{
+"date": "2020-09-10",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046118
+},
+{
+"date": "2020-09-10",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3824
+},
+{
+"date": "2020-09-10",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.3324
+},
+{
+"date": "2020-09-10",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.059663
+},
+{
+"date": "2020-09-11",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.081823
+},
+{
+"date": "2020-09-11",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31513
+},
+{
+"date": "2020-09-11",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.054285
+},
+{
+"date": "2020-09-11",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40822
+},
+{
+"date": "2020-09-11",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.050371
+},
+{
+"date": "2020-09-11",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046547
+},
+{
+"date": "2020-09-11",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3945
+},
+{
+"date": "2020-09-11",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.3377
+},
+{
+"date": "2020-09-11",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.05971
+},
+{
+"date": "2020-09-14",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.082511
+},
+{
+"date": "2020-09-14",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31893
+},
+{
+"date": "2020-09-14",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.054418
+},
+{
+"date": "2020-09-14",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40928
+},
+{
+"date": "2020-09-14",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.050537
+},
+{
+"date": "2020-09-14",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.04659
+},
+{
+"date": "2020-09-14",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.414
+},
+{
+"date": "2020-09-14",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.3585
+},
+{
+"date": "2020-09-14",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.060017
+},
+{
+"date": "2020-09-15",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.08289
+},
+{
+"date": "2020-09-15",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.31825
+},
+{
+"date": "2020-09-15",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055032
+},
+{
+"date": "2020-09-15",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41154
+},
+{
+"date": "2020-09-15",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051107
+},
+{
+"date": "2020-09-15",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.047067
+},
+{
+"date": "2020-09-15",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.4729
+},
+{
+"date": "2020-09-15",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.4083
+},
+{
+"date": "2020-09-15",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.060776
+},
+{
+"date": "2020-09-16",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.083489
+},
+{
+"date": "2020-09-16",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.32113
+},
+{
+"date": "2020-09-16",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055506
+},
+{
+"date": "2020-09-16",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41414
+},
+{
+"date": "2020-09-16",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051619
+},
+{
+"date": "2020-09-16",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.047192
+},
+{
+"date": "2020-09-16",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.5046
+},
+{
+"date": "2020-09-16",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.438
+},
+{
+"date": "2020-09-16",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.061267
+},
+{
+"date": "2020-09-17",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.083831
+},
+{
+"date": "2020-09-17",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.3224
+},
+{
+"date": "2020-09-17",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055752
+},
+{
+"date": "2020-09-17",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41449
+},
+{
+"date": "2020-09-17",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051901
+},
+{
+"date": "2020-09-17",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.047505
+},
+{
+"date": "2020-09-17",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.5082
+},
+{
+"date": "2020-09-17",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.4036
+},
+{
+"date": "2020-09-17",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.061228
+},
+{
+"date": "2020-09-18",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.084806
+},
+{
+"date": "2020-09-18",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.32464
+},
+{
+"date": "2020-09-18",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.056266
+},
+{
+"date": "2020-09-18",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41847
+},
+{
+"date": "2020-09-18",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.052214
+},
+{
+"date": "2020-09-18",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.047681
+},
+{
+"date": "2020-09-18",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.5433
+},
+{
+"date": "2020-09-18",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.4479
+},
+{
+"date": "2020-09-18",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.061785
+},
+{
+"date": "2020-09-21",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.082263
+},
+{
+"date": "2020-09-21",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.32552
+},
+{
+"date": "2020-09-21",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.054509
+},
+{
+"date": "2020-09-21",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.4052
+},
+{
+"date": "2020-09-21",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.050654
+},
+{
+"date": "2020-09-21",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046404
+},
+{
+"date": "2020-09-21",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3915
+},
+{
+"date": "2020-09-21",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.2153
+},
+{
+"date": "2020-09-21",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.059706
+},
+{
+"date": "2020-09-22",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.083196
+},
+{
+"date": "2020-09-22",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.32525
+},
+{
+"date": "2020-09-22",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.054899
+},
+{
+"date": "2020-09-22",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40633
+},
+{
+"date": "2020-09-22",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051078
+},
+{
+"date": "2020-09-22",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.04686
+},
+{
+"date": "2020-09-22",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.4061
+},
+{
+"date": "2020-09-22",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.2714
+},
+{
+"date": "2020-09-22",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.059966
+},
+{
+"date": "2020-09-23",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.082357
+},
+{
+"date": "2020-09-23",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.32312
+},
+{
+"date": "2020-09-23",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.053971
+},
+{
+"date": "2020-09-23",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.39795
+},
+{
+"date": "2020-09-23",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.050098
+},
+{
+"date": "2020-09-23",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046033
+},
+{
+"date": "2020-09-23",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3077
+},
+{
+"date": "2020-09-23",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.1576
+},
+{
+"date": "2020-09-23",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.058575
+},
+{
+"date": "2020-09-24",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.083247
+},
+{
+"date": "2020-09-24",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.32684
+},
+{
+"date": "2020-09-24",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.054219
+},
+{
+"date": "2020-09-24",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40029
+},
+{
+"date": "2020-09-24",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.050333
+},
+{
+"date": "2020-09-24",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.045918
+},
+{
+"date": "2020-09-24",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3344
+},
+{
+"date": "2020-09-24",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.1774
+},
+{
+"date": "2020-09-24",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.058613
+},
+{
+"date": "2020-09-25",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.083156
+},
+{
+"date": "2020-09-25",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.32442
+},
+{
+"date": "2020-09-25",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.054261
+},
+{
+"date": "2020-09-25",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.39925
+},
+{
+"date": "2020-09-25",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.050251
+},
+{
+"date": "2020-09-25",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.045901
+},
+{
+"date": "2020-09-25",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3074
+},
+{
+"date": "2020-09-25",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.1678
+},
+{
+"date": "2020-09-25",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.058462
+},
+{
+"date": "2020-09-28",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.08302
+},
+{
+"date": "2020-09-28",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.32454
+},
+{
+"date": "2020-09-28",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.054378
+},
+{
+"date": "2020-09-28",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.39974
+},
+{
+"date": "2020-09-28",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.050275
+},
+{
+"date": "2020-09-28",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.045503
+},
+{
+"date": "2020-09-28",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.325
+},
+{
+"date": "2020-09-28",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.1849
+},
+{
+"date": "2020-09-28",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.058671
+},
+{
+"date": "2020-09-29",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.082603
+},
+{
+"date": "2020-09-29",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.33229
+},
+{
+"date": "2020-09-29",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.054332
+},
+{
+"date": "2020-09-29",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40153
+},
+{
+"date": "2020-09-29",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.050331
+},
+{
+"date": "2020-09-29",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.045783
+},
+{
+"date": "2020-09-29",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3423
+},
+{
+"date": "2020-09-29",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.2214
+},
+{
+"date": "2020-09-29",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.058897
+},
+{
+"date": "2020-09-30",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.083403
+},
+{
+"date": "2020-09-30",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.33643
+},
+{
+"date": "2020-09-30",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.054817
+},
+{
+"date": "2020-09-30",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40448
+},
+{
+"date": "2020-09-30",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.050738
+},
+{
+"date": "2020-09-30",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046291
+},
+{
+"date": "2020-09-30",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.3786
+},
+{
+"date": "2020-09-30",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.2793
+},
+{
+"date": "2020-09-30",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.059404
+},
+{
+"date": "2020-10-01",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.083527
+},
+{
+"date": "2020-10-01",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.3369
+},
+{
+"date": "2020-10-01",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055212
+},
+{
+"date": "2020-10-01",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40848
+},
+{
+"date": "2020-10-01",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051184
+},
+{
+"date": "2020-10-01",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046436
+},
+{
+"date": "2020-10-01",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.393
+},
+{
+"date": "2020-10-01",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.3458
+},
+{
+"date": "2020-10-01",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.060152
+},
+{
+"date": "2020-10-02",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.084391
+},
+{
+"date": "2020-10-02",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.3404
+},
+{
+"date": "2020-10-02",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055618
+},
+{
+"date": "2020-10-02",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41059
+},
+{
+"date": "2020-10-02",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051546
+},
+{
+"date": "2020-10-02",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046738
+},
+{
+"date": "2020-10-02",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.4349
+},
+{
+"date": "2020-10-02",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.3608
+},
+{
+"date": "2020-10-02",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.060463
+},
+{
+"date": "2020-10-05",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.084669
+},
+{
+"date": "2020-10-05",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.34411
+},
+{
+"date": "2020-10-05",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055731
+},
+{
+"date": "2020-10-05",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41421
+},
+{
+"date": "2020-10-05",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051694
+},
+{
+"date": "2020-10-05",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046943
+},
+{
+"date": "2020-10-05",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.4502
+},
+{
+"date": "2020-10-05",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.4229
+},
+{
+"date": "2020-10-05",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.060833
+},
+{
+"date": "2020-10-06",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.084676
+},
+{
+"date": "2020-10-06",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.336
+},
+{
+"date": "2020-10-06",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055421
+},
+{
+"date": "2020-10-06",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41182
+},
+{
+"date": "2020-10-06",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051406
+},
+{
+"date": "2020-10-06",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046809
+},
+{
+"date": "2020-10-06",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.4503
+},
+{
+"date": "2020-10-06",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.4042
+},
+{
+"date": "2020-10-06",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.060633
+},
+{
+"date": "2020-10-07",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.084273
+},
+{
+"date": "2020-10-07",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.33427
+},
+{
+"date": "2020-10-07",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055094
+},
+{
+"date": "2020-10-07",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40826
+},
+{
+"date": "2020-10-07",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051074
+},
+{
+"date": "2020-10-07",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046689
+},
+{
+"date": "2020-10-07",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.4058
+},
+{
+"date": "2020-10-07",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.3705
+},
+{
+"date": "2020-10-07",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.060115
+},
+{
+"date": "2020-10-08",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.084212
+},
+{
+"date": "2020-10-08",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.33761
+},
+{
+"date": "2020-10-08",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055381
+},
+{
+"date": "2020-10-08",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40972
+},
+{
+"date": "2020-10-08",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051283
+},
+{
+"date": "2020-10-08",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046686
+},
+{
+"date": "2020-10-08",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.4199
+},
+{
+"date": "2020-10-08",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.3945
+},
+{
+"date": "2020-10-08",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.060335
+},
+{
+"date": "2020-10-09",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.084425
+},
+{
+"date": "2020-10-09",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.3386
+},
+{
+"date": "2020-10-09",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055441
+},
+{
+"date": "2020-10-09",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.4068
+},
+{
+"date": "2020-10-09",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051463
+},
+{
+"date": "2020-10-09",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046917
+},
+{
+"date": "2020-10-09",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.436
+},
+{
+"date": "2020-10-09",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.4303
+},
+{
+"date": "2020-10-09",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.0607
+},
+{
+"date": "2020-10-12",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.083964
+},
+{
+"date": "2020-10-12",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.33503
+},
+{
+"date": "2020-10-12",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055141
+},
+{
+"date": "2020-10-12",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40849
+},
+{
+"date": "2020-10-12",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051332
+},
+{
+"date": "2020-10-12",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046506
+},
+{
+"date": "2020-10-12",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.439
+},
+{
+"date": "2020-10-12",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.3862
+},
+{
+"date": "2020-10-12",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.060567
+},
+{
+"date": "2020-10-13",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.084358
+},
+{
+"date": "2020-10-13",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.33628
+},
+{
+"date": "2020-10-13",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055203
+},
+{
+"date": "2020-10-13",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40828
+},
+{
+"date": "2020-10-13",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051428
+},
+{
+"date": "2020-10-13",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046589
+},
+{
+"date": "2020-10-13",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.4447
+},
+{
+"date": "2020-10-13",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.3966
+},
+{
+"date": "2020-10-13",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.060618
+},
+{
+"date": "2020-10-14",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.084468
+},
+{
+"date": "2020-10-14",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.33743
+},
+{
+"date": "2020-10-14",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.05538
+},
+{
+"date": "2020-10-14",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40791
+},
+{
+"date": "2020-10-14",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051574
+},
+{
+"date": "2020-10-14",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.04662
+},
+{
+"date": "2020-10-14",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.4405
+},
+{
+"date": "2020-10-14",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.3797
+},
+{
+"date": "2020-10-14",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.060599
+},
+{
+"date": "2020-10-15",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.084749
+},
+{
+"date": "2020-10-15",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.33759
+},
+{
+"date": "2020-10-15",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.054764
+},
+{
+"date": "2020-10-15",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.4032
+},
+{
+"date": "2020-10-15",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051196
+},
+{
+"date": "2020-10-15",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.04635
+},
+{
+"date": "2020-10-15",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.4003
+},
+{
+"date": "2020-10-15",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.3047
+},
+{
+"date": "2020-10-15",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.059889
+},
+{
+"date": "2020-10-16",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.085394
+},
+{
+"date": "2020-10-16",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.34072
+},
+{
+"date": "2020-10-16",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055301
+},
+{
+"date": "2020-10-16",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40563
+},
+{
+"date": "2020-10-16",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051582
+},
+{
+"date": "2020-10-16",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046896
+},
+{
+"date": "2020-10-16",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.4397
+},
+{
+"date": "2020-10-16",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.375
+},
+{
+"date": "2020-10-16",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.060562
+},
+{
+"date": "2020-10-19",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.085524
+},
+{
+"date": "2020-10-19",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.34126
+},
+{
+"date": "2020-10-19",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055334
+},
+{
+"date": "2020-10-19",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40642
+},
+{
+"date": "2020-10-19",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051598
+},
+{
+"date": "2020-10-19",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046742
+},
+{
+"date": "2020-10-19",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.4578
+},
+{
+"date": "2020-10-19",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.4038
+},
+{
+"date": "2020-10-19",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.060808
+},
+{
+"date": "2020-10-20",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.086051
+},
+{
+"date": "2020-10-20",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.33897
+},
+{
+"date": "2020-10-20",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.054926
+},
+{
+"date": "2020-10-20",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.4042
+},
+{
+"date": "2020-10-20",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051218
+},
+{
+"date": "2020-10-20",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046777
+},
+{
+"date": "2020-10-20",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.4481
+},
+{
+"date": "2020-10-20",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.3915
+},
+{
+"date": "2020-10-20",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.060488
+},
+{
+"date": "2020-10-21",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.086087
+},
+{
+"date": "2020-10-21",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.34016
+},
+{
+"date": "2020-10-21",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055126
+},
+{
+"date": "2020-10-21",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40581
+},
+{
+"date": "2020-10-21",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051447
+},
+{
+"date": "2020-10-21",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.04669
+},
+{
+"date": "2020-10-21",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.4952
+},
+{
+"date": "2020-10-21",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.3933
+},
+{
+"date": "2020-10-21",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.060975
+},
+{
+"date": "2020-10-22",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.086346
+},
+{
+"date": "2020-10-22",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.34441
+},
+{
+"date": "2020-10-22",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055645
+},
+{
+"date": "2020-10-22",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40973
+},
+{
+"date": "2020-10-22",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051878
+},
+{
+"date": "2020-10-22",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.046832
+},
+{
+"date": "2020-10-22",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.5192
+},
+{
+"date": "2020-10-22",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.4184
+},
+{
+"date": "2020-10-22",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.061325
+},
+{
+"date": "2020-10-23",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.086386
+},
+{
+"date": "2020-10-23",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.34419
+},
+{
+"date": "2020-10-23",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055835
+},
+{
+"date": "2020-10-23",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41248
+},
+{
+"date": "2020-10-23",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.052109
+},
+{
+"date": "2020-10-23",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.04725
+},
+{
+"date": "2020-10-23",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.5504
+},
+{
+"date": "2020-10-23",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.4704
+},
+{
+"date": "2020-10-23",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.061781
+},
+{
+"date": "2020-10-26",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.086381
+},
+{
+"date": "2020-10-26",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.34732
+},
+{
+"date": "2020-10-26",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055805
+},
+{
+"date": "2020-10-26",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41307
+},
+{
+"date": "2020-10-26",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.052062
+},
+{
+"date": "2020-10-26",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.047249
+},
+{
+"date": "2020-10-26",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.5579
+},
+{
+"date": "2020-10-26",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.4629
+},
+{
+"date": "2020-10-26",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.061532
+},
+{
+"date": "2020-10-27",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.087006
+},
+{
+"date": "2020-10-27",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.34997
+},
+{
+"date": "2020-10-27",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.0563
+},
+{
+"date": "2020-10-27",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41625
+},
+{
+"date": "2020-10-27",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.05246
+},
+{
+"date": "2020-10-27",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.047591
+},
+{
+"date": "2020-10-27",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.5726
+},
+{
+"date": "2020-10-27",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.4914
+},
+{
+"date": "2020-10-27",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.062071
+},
+{
+"date": "2020-10-28",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.08639
+},
+{
+"date": "2020-10-28",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.34961
+},
+{
+"date": "2020-10-28",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055639
+},
+{
+"date": "2020-10-28",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41025
+},
+{
+"date": "2020-10-28",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.052033
+},
+{
+"date": "2020-10-28",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.047174
+},
+{
+"date": "2020-10-28",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.5166
+},
+{
+"date": "2020-10-28",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.3667
+},
+{
+"date": "2020-10-28",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.061019
+},
+{
+"date": "2020-10-29",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.086693
+},
+{
+"date": "2020-10-29",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.35191
+},
+{
+"date": "2020-10-29",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.055553
+},
+{
+"date": "2020-10-29",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.40833
+},
+{
+"date": "2020-10-29",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.051996
+},
+{
+"date": "2020-10-29",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.04702
+},
+{
+"date": "2020-10-29",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.5282
+},
+{
+"date": "2020-10-29",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.3482
+},
+{
+"date": "2020-10-29",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.060856
+},
+{
+"date": "2020-10-30",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.087009
+},
+{
+"date": "2020-10-30",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.35516
+},
+{
+"date": "2020-10-30",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.056199
+},
+{
+"date": "2020-10-30",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41058
+},
+{
+"date": "2020-10-30",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.052532
+},
+{
+"date": "2020-10-30",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.047388
+},
+{
+"date": "2020-10-30",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.5762
+},
+{
+"date": "2020-10-30",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.4279
+},
+{
+"date": "2020-10-30",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.061452
+},
+{
+"date": "2020-11-02",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.087489
+},
+{
+"date": "2020-11-02",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.35411
+},
+{
+"date": "2020-11-02",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.056596
+},
+{
+"date": "2020-11-02",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41256
+},
+{
+"date": "2020-11-02",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.052918
+},
+{
+"date": "2020-11-02",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.047654
+},
+{
+"date": "2020-11-02",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.5909
+},
+{
+"date": "2020-11-02",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.4523
+},
+{
+"date": "2020-11-02",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.06166
+},
+{
+"date": "2020-11-03",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.087414
+},
+{
+"date": "2020-11-03",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.35561
+},
+{
+"date": "2020-11-03",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.05706
+},
+{
+"date": "2020-11-03",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41665
+},
+{
+"date": "2020-11-03",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.053282
+},
+{
+"date": "2020-11-03",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.047976
+},
+{
+"date": "2020-11-03",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.6392
+},
+{
+"date": "2020-11-03",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.5302
+},
+{
+"date": "2020-11-03",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.06235
+},
+{
+"date": "2020-11-04",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.086905
+},
+{
+"date": "2020-11-04",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.35494
+},
+{
+"date": "2020-11-04",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.056755
+},
+{
+"date": "2020-11-04",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.4149
+},
+{
+"date": "2020-11-04",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.053166
+},
+{
+"date": "2020-11-04",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.047825
+},
+{
+"date": "2020-11-04",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.6358
+},
+{
+"date": "2020-11-04",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.5027
+},
+{
+"date": "2020-11-04",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.062316
+},
+{
+"date": "2020-11-05",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.087515
+},
+{
+"date": "2020-11-05",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.35264
+},
+{
+"date": "2020-11-05",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.05738
+},
+{
+"date": "2020-11-05",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41912
+},
+{
+"date": "2020-11-05",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.053506
+},
+{
+"date": "2020-11-05",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.048396
+},
+{
+"date": "2020-11-05",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.6947
+},
+{
+"date": "2020-11-05",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.5738
+},
+{
+"date": "2020-11-05",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.063432
+},
+{
+"date": "2020-11-06",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.087513
+},
+{
+"date": "2020-11-06",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.35345
+},
+{
+"date": "2020-11-06",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.057143
+},
+{
+"date": "2020-11-06",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.41977
+},
+{
+"date": "2020-11-06",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.053495
+},
+{
+"date": "2020-11-06",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.048376
+},
+{
+"date": "2020-11-06",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.708
+},
+{
+"date": "2020-11-06",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.5617
+},
+{
+"date": "2020-11-06",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.063499
+},
+{
+"date": "2020-11-09",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.08954
+},
+{
+"date": "2020-11-09",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.34443
+},
+{
+"date": "2020-11-09",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.059447
+},
+{
+"date": "2020-11-09",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.43283
+},
+{
+"date": "2020-11-09",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.055156
+},
+{
+"date": "2020-11-09",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.049764
+},
+{
+"date": "2020-11-09",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.8337
+},
+{
+"date": "2020-11-09",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.8763
+},
+{
+"date": "2020-11-09",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.065541
+},
+{
+"date": "2020-11-10",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.088482
+},
+{
+"date": "2020-11-10",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.34638
+},
+{
+"date": "2020-11-10",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.058946
+},
+{
+"date": "2020-11-10",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.42563
+},
+{
+"date": "2020-11-10",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.054494
+},
+{
+"date": "2020-11-10",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.048599
+},
+{
+"date": "2020-11-10",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.7773
+},
+{
+"date": "2020-11-10",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.7769
+},
+{
+"date": "2020-11-10",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.064346
+},
+{
+"date": "2020-11-11",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.087739
+},
+{
+"date": "2020-11-11",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.34633
+},
+{
+"date": "2020-11-11",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.058556
+},
+{
+"date": "2020-11-11",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.42287
+},
+{
+"date": "2020-11-11",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.054253
+},
+{
+"date": "2020-11-11",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.04825
+},
+{
+"date": "2020-11-11",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.7505
+},
+{
+"date": "2020-11-11",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.7312
+},
+{
+"date": "2020-11-11",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.063835
+},
+{
+"date": "2020-11-12",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.087952
+},
+{
+"date": "2020-11-12",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.34416
+},
+{
+"date": "2020-11-12",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.058434
+},
+{
+"date": "2020-11-12",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.4224
+},
+{
+"date": "2020-11-12",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.054081
+},
+{
+"date": "2020-11-12",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.048546
+},
+{
+"date": "2020-11-12",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.7627
+},
+{
+"date": "2020-11-12",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.7196
+},
+{
+"date": "2020-11-12",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.063767
+},
+{
+"date": "2020-11-13",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.088554
+},
+{
+"date": "2020-11-13",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.35046
+},
+{
+"date": "2020-11-13",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.058701
+},
+{
+"date": "2020-11-13",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.42414
+},
+{
+"date": "2020-11-13",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.054328
+},
+{
+"date": "2020-11-13",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.048723
+},
+{
+"date": "2020-11-13",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.7909
+},
+{
+"date": "2020-11-13",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.7301
+},
+{
+"date": "2020-11-13",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.064188
+},
+{
+"date": "2020-11-16",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.088985
+},
+{
+"date": "2020-11-16",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.3506
+},
+{
+"date": "2020-11-16",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.059332
+},
+{
+"date": "2020-11-16",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.42746
+},
+{
+"date": "2020-11-16",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.054841
+},
+{
+"date": "2020-11-16",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.049257
+},
+{
+"date": "2020-11-16",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.8303
+},
+{
+"date": "2020-11-16",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.8085
+},
+{
+"date": "2020-11-16",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.064877
+},
+{
+"date": "2020-11-17",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.088691
+},
+{
+"date": "2020-11-17",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.35166
+},
+{
+"date": "2020-11-17",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.059084
+},
+{
+"date": "2020-11-17",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.4255
+},
+{
+"date": "2020-11-17",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.054626
+},
+{
+"date": "2020-11-17",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.048937
+},
+{
+"date": "2020-11-17",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.8335
+},
+{
+"date": "2020-11-17",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.7616
+},
+{
+"date": "2020-11-17",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.064907
+},
+{
+"date": "2020-11-18",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.088757
+},
+{
+"date": "2020-11-18",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.34447
+},
+{
+"date": "2020-11-18",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.059142
+},
+{
+"date": "2020-11-18",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.42568
+},
+{
+"date": "2020-11-18",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.0547
+},
+{
+"date": "2020-11-18",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.048887
+},
+{
+"date": "2020-11-18",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.8142
+},
+{
+"date": "2020-11-18",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.7435
+},
+{
+"date": "2020-11-18",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.064918
+},
+{
+"date": "2020-11-19",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.088844
+},
+{
+"date": "2020-11-19",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.346
+},
+{
+"date": "2020-11-19",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.058951
+},
+{
+"date": "2020-11-19",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.42547
+},
+{
+"date": "2020-11-19",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.054599
+},
+{
+"date": "2020-11-19",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.0488
+},
+{
+"date": "2020-11-19",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.7936
+},
+{
+"date": "2020-11-19",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.7201
+},
+{
+"date": "2020-11-19",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.064602
+},
+{
+"date": "2020-11-20",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.089065
+},
+{
+"date": "2020-11-20",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.34769
+},
+{
+"date": "2020-11-20",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.059339
+},
+{
+"date": "2020-11-20",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.42766
+},
+{
+"date": "2020-11-20",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.054887
+},
+{
+"date": "2020-11-20",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.049065
+},
+{
+"date": "2020-11-20",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.8268
+},
+{
+"date": "2020-11-20",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.761
+},
+{
+"date": "2020-11-20",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.065113
+},
+{
+"date": "2020-11-23",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.088965
+},
+{
+"date": "2020-11-23",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.34963
+},
+{
+"date": "2020-11-23",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.059222
+},
+{
+"date": "2020-11-23",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.42845
+},
+{
+"date": "2020-11-23",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.054805
+},
+{
+"date": "2020-11-23",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.048715
+},
+{
+"date": "2020-11-23",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.8285
+},
+{
+"date": "2020-11-23",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.7667
+},
+{
+"date": "2020-11-23",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.065223
+},
+{
+"date": "2020-11-24",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.088773
+},
+{
+"date": "2020-11-24",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.35094
+},
+{
+"date": "2020-11-24",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.059455
+},
+{
+"date": "2020-11-24",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.42892
+},
+{
+"date": "2020-11-24",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.054883
+},
+{
+"date": "2020-11-24",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.048852
+},
+{
+"date": "2020-11-24",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.8245
+},
+{
+"date": "2020-11-24",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.8088
+},
+{
+"date": "2020-11-24",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.065119
+},
+{
+"date": "2020-11-25",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.089211
+},
+{
+"date": "2020-11-25",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.35073
+},
+{
+"date": "2020-11-25",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.059704
+},
+{
+"date": "2020-11-25",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.43084
+},
+{
+"date": "2020-11-25",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.055102
+},
+{
+"date": "2020-11-25",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.049112
+},
+{
+"date": "2020-11-25",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.841
+},
+{
+"date": "2020-11-25",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.8432
+},
+{
+"date": "2020-11-25",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.065517
+},
+{
+"date": "2020-11-26",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.08925
+},
+{
+"date": "2020-11-26",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.35061
+},
+{
+"date": "2020-11-26",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.059708
+},
+{
+"date": "2020-11-26",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.43211
+},
+{
+"date": "2020-11-26",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.055219
+},
+{
+"date": "2020-11-26",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.049216
+},
+{
+"date": "2020-11-26",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.8518
+},
+{
+"date": "2020-11-26",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.8493
+},
+{
+"date": "2020-11-26",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.06571
+},
+{
+"date": "2020-11-27",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.088592
+},
+{
+"date": "2020-11-27",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.3505
+},
+{
+"date": "2020-11-27",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.05927
+},
+{
+"date": "2020-11-27",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.42934
+},
+{
+"date": "2020-11-27",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.054747
+},
+{
+"date": "2020-11-27",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.048967
+},
+{
+"date": "2020-11-27",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.8343
+},
+{
+"date": "2020-11-27",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.8013
+},
+{
+"date": "2020-11-27",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.06527
+},
+{
+"date": "2020-11-30",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.088173
+},
+{
+"date": "2020-11-30",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.34474
+},
+{
+"date": "2020-11-30",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.058827
+},
+{
+"date": "2020-11-30",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.42767
+},
+{
+"date": "2020-11-30",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.054274
+},
+{
+"date": "2020-11-30",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.048762
+},
+{
+"date": "2020-11-30",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.8158
+},
+{
+"date": "2020-11-30",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.7728
+},
+{
+"date": "2020-11-30",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.06502
+},
+{
+"date": "2020-12-01",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.088778
+},
+{
+"date": "2020-12-01",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.3468
+},
+{
+"date": "2020-12-01",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.059113
+},
+{
+"date": "2020-12-01",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.42899
+},
+{
+"date": "2020-12-01",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.054552
+},
+{
+"date": "2020-12-01",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.048987
+},
+{
+"date": "2020-12-01",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.809
+},
+{
+"date": "2020-12-01",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.8146
+},
+{
+"date": "2020-12-01",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.065288
+},
+{
+"date": "2020-12-02",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.088286
+},
+{
+"date": "2020-12-02",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.33927
+},
+{
+"date": "2020-12-02",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.058299
+},
+{
+"date": "2020-12-02",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.42679
+},
+{
+"date": "2020-12-02",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.053885
+},
+{
+"date": "2020-12-02",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.048761
+},
+{
+"date": "2020-12-02",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.7942
+},
+{
+"date": "2020-12-02",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.7966
+},
+{
+"date": "2020-12-02",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.065018
+},
+{
+"date": "2020-12-03",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.088211
+},
+{
+"date": "2020-12-03",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.33987
+},
+{
+"date": "2020-12-03",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.058396
+},
+{
+"date": "2020-12-03",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.42899
+},
+{
+"date": "2020-12-03",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.053916
+},
+{
+"date": "2020-12-03",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.048717
+},
+{
+"date": "2020-12-03",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.8367
+},
+{
+"date": "2020-12-03",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.8198
+},
+{
+"date": "2020-12-03",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.065513
+},
+{
+"date": "2020-12-04",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.088735
+},
+{
+"date": "2020-12-04",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.33984
+},
+{
+"date": "2020-12-04",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.058601
+},
+{
+"date": "2020-12-04",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.43006
+},
+{
+"date": "2020-12-04",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.054149
+},
+{
+"date": "2020-12-04",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.048887
+},
+{
+"date": "2020-12-04",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.8559
+},
+{
+"date": "2020-12-04",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.8467
+},
+{
+"date": "2020-12-04",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.06584
+},
+{
+"date": "2020-12-07",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.088871
+},
+{
+"date": "2020-12-07",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.33718
+},
+{
+"date": "2020-12-07",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.058629
+},
+{
+"date": "2020-12-07",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.43046
+},
+{
+"date": "2020-12-07",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.054276
+},
+{
+"date": "2020-12-07",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.049508
+},
+{
+"date": "2020-12-07",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.8647
+},
+{
+"date": "2020-12-07",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.855
+},
+{
+"date": "2020-12-07",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.065826
+},
+{
+"date": "2020-12-08",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.089669
+},
+{
+"date": "2020-12-08",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.33985
+},
+{
+"date": "2020-12-08",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.059185
+},
+{
+"date": "2020-12-08",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.43432
+},
+{
+"date": "2020-12-08",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.054897
+},
+{
+"date": "2020-12-08",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.050035
+},
+{
+"date": "2020-12-08",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.897
+},
+{
+"date": "2020-12-08",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.9269
+},
+{
+"date": "2020-12-08",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.066502
+},
+{
+"date": "2020-12-09",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.089541
+},
+{
+"date": "2020-12-09",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.34297
+},
+{
+"date": "2020-12-09",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.05955
+},
+{
+"date": "2020-12-09",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.43798
+},
+{
+"date": "2020-12-09",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.055323
+},
+{
+"date": "2020-12-09",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.049791
+},
+{
+"date": "2020-12-09",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.9355
+},
+{
+"date": "2020-12-09",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.9735
+},
+{
+"date": "2020-12-09",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.066991
+},
+{
+"date": "2020-12-10",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.088916
+},
+{
+"date": "2020-12-10",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.33895
+},
+{
+"date": "2020-12-10",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.059184
+},
+{
+"date": "2020-12-10",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.43605
+},
+{
+"date": "2020-12-10",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.055019
+},
+{
+"date": "2020-12-10",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.050122
+},
+{
+"date": "2020-12-10",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.9105
+},
+{
+"date": "2020-12-10",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.9616
+},
+{
+"date": "2020-12-10",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.066656
+},
+{
+"date": "2020-12-11",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.087715
+},
+{
+"date": "2020-12-11",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.33499
+},
+{
+"date": "2020-12-11",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.0588
+},
+{
+"date": "2020-12-11",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.43277
+},
+{
+"date": "2020-12-11",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.054515
+},
+{
+"date": "2020-12-11",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.050314
+},
+{
+"date": "2020-12-11",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.8775
+},
+{
+"date": "2020-12-11",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.8842
+},
+{
+"date": "2020-12-11",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.066111
+},
+{
+"date": "2020-12-14",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.0881
+},
+{
+"date": "2020-12-14",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.33584
+},
+{
+"date": "2020-12-14",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.059099
+},
+{
+"date": "2020-12-14",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.43648
+},
+{
+"date": "2020-12-14",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.054843
+},
+{
+"date": "2020-12-14",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.049743
+},
+{
+"date": "2020-12-14",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.9057
+},
+{
+"date": "2020-12-14",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.9162
+},
+{
+"date": "2020-12-14",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.0667
+},
+{
+"date": "2020-12-15",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.088821
+},
+{
+"date": "2020-12-15",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.34057
+},
+{
+"date": "2020-12-15",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.059369
+},
+{
+"date": "2020-12-15",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.43803
+},
+{
+"date": "2020-12-15",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.055124
+},
+{
+"date": "2020-12-15",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.05005
+},
+{
+"date": "2020-12-15",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.9248
+},
+{
+"date": "2020-12-15",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.95
+},
+{
+"date": "2020-12-15",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.066921
+},
+{
+"date": "2020-12-16",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.088881
+},
+{
+"date": "2020-12-16",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.3439
+},
+{
+"date": "2020-12-16",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.059534
+},
+{
+"date": "2020-12-16",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.43954
+},
+{
+"date": "2020-12-16",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.055195
+},
+{
+"date": "2020-12-16",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.049648
+},
+{
+"date": "2020-12-16",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.955
+},
+{
+"date": "2020-12-16",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.9529
+},
+{
+"date": "2020-12-16",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.067277
+},
+{
+"date": "2020-12-17",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.089267
+},
+{
+"date": "2020-12-17",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.34555
+},
+{
+"date": "2020-12-17",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.060177
+},
+{
+"date": "2020-12-17",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.44492
+},
+{
+"date": "2020-12-17",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.055611
+},
+{
+"date": "2020-12-17",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.050078
+},
+{
+"date": "2020-12-17",
+"base": "ZAR",
+"quote": "INR",
+"rate": 5.0115
+},
+{
+"date": "2020-12-17",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.0176
+},
+{
+"date": "2020-12-17",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.068101
+},
+{
+"date": "2020-12-18",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.090135
+},
+{
+"date": "2020-12-18",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.35069
+},
+{
+"date": "2020-12-18",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.060689
+},
+{
+"date": "2020-12-18",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.4485
+},
+{
+"date": "2020-12-18",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.05596
+},
+{
+"date": "2020-12-18",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.050827
+},
+{
+"date": "2020-12-18",
+"base": "ZAR",
+"quote": "INR",
+"rate": 5.0429
+},
+{
+"date": "2020-12-18",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.0896
+},
+{
+"date": "2020-12-18",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.068601
+},
+{
+"date": "2020-12-21",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.089577
+},
+{
+"date": "2020-12-21",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.34915
+},
+{
+"date": "2020-12-21",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.059774
+},
+{
+"date": "2020-12-21",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.44116
+},
+{
+"date": "2020-12-21",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.055295
+},
+{
+"date": "2020-12-21",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.050656
+},
+{
+"date": "2020-12-21",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.9839
+},
+{
+"date": "2020-12-21",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 6.9694
+},
+{
+"date": "2020-12-21",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.06731
+},
+{
+"date": "2020-12-22",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.090684
+},
+{
+"date": "2020-12-22",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.35197
+},
+{
+"date": "2020-12-22",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.060697
+},
+{
+"date": "2020-12-22",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.44838
+},
+{
+"date": "2020-12-22",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.056009
+},
+{
+"date": "2020-12-22",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.051051
+},
+{
+"date": "2020-12-22",
+"base": "ZAR",
+"quote": "INR",
+"rate": 5.063
+},
+{
+"date": "2020-12-22",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.0862
+},
+{
+"date": "2020-12-22",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.068549
+},
+{
+"date": "2020-12-23",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.090604
+},
+{
+"date": "2020-12-23",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.35339
+},
+{
+"date": "2020-12-23",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.060918
+},
+{
+"date": "2020-12-23",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.44717
+},
+{
+"date": "2020-12-23",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.056213
+},
+{
+"date": "2020-12-23",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.050985
+},
+{
+"date": "2020-12-23",
+"base": "ZAR",
+"quote": "INR",
+"rate": 5.0476
+},
+{
+"date": "2020-12-23",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.0823
+},
+{
+"date": "2020-12-23",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.068389
+},
+{
+"date": "2020-12-24",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.089979
+},
+{
+"date": "2020-12-24",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.35684
+},
+{
+"date": "2020-12-24",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.060874
+},
+{
+"date": "2020-12-24",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.44669
+},
+{
+"date": "2020-12-24",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.0561
+},
+{
+"date": "2020-12-24",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.050375
+},
+{
+"date": "2020-12-24",
+"base": "ZAR",
+"quote": "INR",
+"rate": 5.0313
+},
+{
+"date": "2020-12-24",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.09
+},
+{
+"date": "2020-12-24",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.068403
+},
+{
+"date": "2020-12-28",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.09035
+},
+{
+"date": "2020-12-28",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.35641
+},
+{
+"date": "2020-12-28",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.060975
+},
+{
+"date": "2020-12-28",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.44889
+},
+{
+"date": "2020-12-28",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.056177
+},
+{
+"date": "2020-12-28",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.050789
+},
+{
+"date": "2020-12-28",
+"base": "ZAR",
+"quote": "INR",
+"rate": 5.0455
+},
+{
+"date": "2020-12-28",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.1087
+},
+{
+"date": "2020-12-28",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.068643
+},
+{
+"date": "2020-12-29",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.089735
+},
+{
+"date": "2020-12-29",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.35467
+},
+{
+"date": "2020-12-29",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.060462
+},
+{
+"date": "2020-12-29",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.4457
+},
+{
+"date": "2020-12-29",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.055663
+},
+{
+"date": "2020-12-29",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.050578
+},
+{
+"date": "2020-12-29",
+"base": "ZAR",
+"quote": "INR",
+"rate": 5.0065
+},
+{
+"date": "2020-12-29",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.0821
+},
+{
+"date": "2020-12-29",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.068238
+},
+{
+"date": "2020-12-30",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.089002
+},
+{
+"date": "2020-12-30",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.35308
+},
+{
+"date": "2020-12-30",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.060299
+},
+{
+"date": "2020-12-30",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.44506
+},
+{
+"date": "2020-12-30",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.055539
+},
+{
+"date": "2020-12-30",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.050156
+},
+{
+"date": "2020-12-30",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.992
+},
+{
+"date": "2020-12-30",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.0296
+},
+{
+"date": "2020-12-30",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.068208
+},
+{
+"date": "2020-12-31",
+"base": "ZAR",
+"quote": "AUD",
+"rate": 0.088204
+},
+{
+"date": "2020-12-31",
+"base": "ZAR",
+"quote": "BRL",
+"rate": 0.35365
+},
+{
+"date": "2020-12-31",
+"base": "ZAR",
+"quote": "CHF",
+"rate": 0.059938
+},
+{
+"date": "2020-12-31",
+"base": "ZAR",
+"quote": "CNY",
+"rate": 0.44515
+},
+{
+"date": "2020-12-31",
+"base": "ZAR",
+"quote": "EUR",
+"rate": 0.055488
+},
+{
+"date": "2020-12-31",
+"base": "ZAR",
+"quote": "GBP",
+"rate": 0.049885
+},
+{
+"date": "2020-12-31",
+"base": "ZAR",
+"quote": "INR",
+"rate": 4.9751
+},
+{
+"date": "2020-12-31",
+"base": "ZAR",
+"quote": "JPY",
+"rate": 7.0187
+},
+{
+"date": "2020-12-31",
+"base": "ZAR",
+"quote": "USD",
+"rate": 0.068089
+}
+]
+}
