@@ -21,6 +21,7 @@ BASE = "ZAR"
 CURRENCIES = pd.read_csv(SEEDS / "currencies.csv")["currency"].tolist()
 
 BACKFILL_START = "2010-01-01"     # first run loads full history from here
+PAUSE_BETWEEN_CALLS_S = 3          # pause between API calls during a back-fill
 LOOKBACK_DAYS = 7                 # each run re-reads the last week to pick up any revisions
 SILVER_FILE = SILVER / "fx_rates.csv"
 

@@ -35,6 +35,7 @@ def sandbox(tmp_path, monkeypatch):
     monkeypatch.setattr(config, "SILVER_FILE", tmp_path / "silver" / "fx_rates.csv")
     monkeypatch.setattr(config, "WAREHOUSE", tmp_path / "warehouse.duckdb")
     monkeypatch.setattr(config, "BACKFILL_START", "2023-01-01")
+    monkeypatch.setattr(config, "PAUSE_BETWEEN_CALLS_S", 0)
     monkeypatch.setattr(pipeline, "RUN_LOG", tmp_path / "logs" / "pipeline_runs.csv")
     monkeypatch.setattr(extract, "fetch", fake_api)
     return tmp_path
@@ -120,3 +121,30 @@ def test_failed_quality_check_blocks_publishing(sandbox, monkeypatch):
     assert not config.SILVER_FILE.exists()
     runs = pd.read_csv(sandbox / "logs" / "pipeline_runs.csv")
     assert runs.iloc[-1].status == "failed"
+
+
+def test_closed_windows_are_replayed_from_bronze(sandbox, monkeypatch):
+    calls = []
+    def counting_api(s, e, *a, **k):
+        calls.append((s, e))
+        return fake_api(s, e)
+    monkeypatch.setattr(extract, "fetch", counting_api)
+    extract.extract(None, date(2026, 12, 4), "r1")
+    assert len(calls) == 4                                              # 2023, 2024, 2025, 2026
+    calls.clear()
+    extract.extract(None, date(2026, 12, 4), "r2")                      # e.g. a retry after a failed run
+    assert calls == [(date(2026, 1, 1), date(2026, 12, 4))]            # only the open year is downloaded again
+
+
+def test_rate_limit_waits_then_retries(monkeypatch):
+    class Resp:
+        def __init__(self, code): self.status_code, self.headers = code, {"Retry-After": "1"}
+        def raise_for_status(self): pass
+        def json(self): return [{"date": "2026-12-04", "base": "ZAR", "quote": "USD", "rate": 0.058}]
+    replies = iter([Resp(429), Resp(200)])
+    class Session:
+        def get(self, *a, **k): return next(replies)
+    waits = []
+    monkeypatch.setattr(extract.time, "sleep", waits.append)
+    assert len(extract.fetch(date(2026, 12, 4), date(2026, 12, 4), session=Session())) == 1
+    assert waits == [30]
