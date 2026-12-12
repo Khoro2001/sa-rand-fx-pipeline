@@ -1,10 +1,10 @@
 check,severity,passed,failing_rows,detail,run_id
-no_missing_values,error,True,0,"No missing dates, currencies or rates",20261211T083628Z-0148dc
-rates_are_positive,error,True,0,All rates are above zero,20261211T083628Z-0148dc
-currencies_are_known,error,True,0,Every currency is in the reference list,20261211T083628Z-0148dc
-one_rate_per_currency_per_day,error,True,0,"No duplicate (date, currency) rows",20261211T083628Z-0148dc
-no_rows_lost,error,True,0,"Row count grew or held (39,042 to 39,051)",20261211T083628Z-0148dc
-all_currencies_every_day,warning,True,0,Every trading day in the last year has all currencies,20261211T083628Z-0148dc
-no_unexpected_gaps,warning,True,0,No gaps longer than 6 days,20261211T083628Z-0148dc
-data_is_fresh,warning,True,0,Newest rate is 1 day(s) old (2026-12-10),20261211T083628Z-0148dc
-large_daily_moves_reviewed,warning,False,22,22 daily moves above 5% (listed in anomalies.csv),20261211T083628Z-0148dc
+no_missing_values,error,True,0,"No missing dates, currencies or rates",20261212T085239Z-df392e
+rates_are_positive,error,True,0,All rates are above zero,20261212T085239Z-df392e
+currencies_are_known,error,True,0,Every currency is in the reference list,20261212T085239Z-df392e
+one_rate_per_currency_per_day,error,True,0,"No duplicate (date, currency) rows",20261212T085239Z-df392e
+no_rows_lost,error,True,0,"Row count grew or held (39,051 to 39,060)",20261212T085239Z-df392e
+all_currencies_every_day,warning,True,0,Every trading day in the last year has all currencies,20261212T085239Z-df392e
+no_unexpected_gaps,warning,True,0,No gaps longer than 6 days,20261212T085239Z-df392e
+data_is_fresh,warning,True,0,Newest rate is 1 day(s) old (2026-12-11),20261212T085239Z-df392e
+large_daily_moves_reviewed,warning,False,22,22 daily moves above 5% (listed in anomalies.csv),20261212T085239Z-df392e
